@@ -13,7 +13,7 @@ void print1(int n){
         cout << endl;
     }
 }
-
+// main function
 int main(){
     int n = 6;
     print1(n);
