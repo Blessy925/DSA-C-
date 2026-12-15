@@ -19,7 +19,7 @@ public:
     MyLinkedList() {
         head = NULL;
     }
-
+     // get function
     int get(int index) {
         Node* temp = head;
 
@@ -32,13 +32,13 @@ public:
 
         return -1;
     }
-
+     //node added at head
     void addAtHead(int val) {
         Node* newNode = new Node(val);
         newNode->next = head;
         head = newNode;
     }
-
+    //node added at tail
     void addAtTail(int val) {
         Node* newNode = new Node(val);
 
@@ -75,7 +75,7 @@ public:
         newNode->next = temp->next;
         temp->next = newNode;
     }
-
+    //to delete node at index
     void deleteAtIndex(int index) {
         if (head == NULL)
             return;
@@ -112,7 +112,7 @@ public:
         cout << endl;
     }
 
-    ~MyLinkedList() {
+    MyLinkedList() {
         while (head != NULL) {
             Node* temp = head;
             head = head->next;

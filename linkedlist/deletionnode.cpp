@@ -14,7 +14,7 @@ public:
     }
 };
 
-
+//delete node
 void deleteHead(Node* &head) {
     if(head == NULL) return;
 
@@ -24,7 +24,7 @@ void deleteHead(Node* &head) {
     delete temp;
 }
 
-
+//print list
 void printList(Node* head) {
     Node* temp = head;
 
