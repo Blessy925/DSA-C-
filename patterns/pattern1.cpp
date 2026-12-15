@@ -9,6 +9,7 @@ void print1(int n){
         for(int j = 0; j < n; j++){
             cout << "* ";
         }
+        // to start new row
         cout << endl;
     }
 }
