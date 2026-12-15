@@ -2,5 +2,7 @@
 
 class solution{
     public:
-        
+        ListNode* deletenode(ListNode* head){
+            
+        }
 }
