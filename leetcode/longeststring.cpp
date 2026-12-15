@@ -24,7 +24,7 @@ int main() {
         maxLen = max(maxLen, right - left + 1);
     }
 
-    cout << maxLen;
+    cout<< maxLen;
 
     return 0;
 }
