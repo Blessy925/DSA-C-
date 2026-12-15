@@ -3,8 +3,9 @@
 using namespace std;
 
 void print1(int n){
-    //
+    //outer loop for printing number of rows
     for(int i = 0; i < n; i++){
+        //
         for(int j = 0; j < n; j++){
             cout << "* ";
         }
