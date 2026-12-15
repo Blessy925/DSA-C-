@@ -19,7 +19,7 @@ public:
     MyLinkedList() {
         head = NULL;
     }
-     // get function
+     // 
     int get(int index) {
         Node* temp = head;
 
