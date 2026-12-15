@@ -3,6 +3,7 @@
 class solution{
     public:
         ListNode* deletenode(ListNode* head){
-            dummy = ListNode()
+
+            dummy = ListNode(0)        
         }
 }
