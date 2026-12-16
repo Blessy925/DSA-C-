@@ -25,8 +25,8 @@ void explainvector(){
         cout << x ; 
     }
 
-    for(int it = v.begin(); it <= v.size()-1 ; it++){
-        cout << it << " ";
+    for(int i=0; it <v.size(); i++){
+        cout << v[i] << " ";
 
     }
 
