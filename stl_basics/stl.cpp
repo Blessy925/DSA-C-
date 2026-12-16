@@ -109,7 +109,7 @@ void explainset(){
 void explainmap(){
     map <int,int> m = {{1,2},{3,3},{4,5}};
 
-    for(int x : m){
+    for(auto x : m){
         cout << x <<" ";
     }
 }
