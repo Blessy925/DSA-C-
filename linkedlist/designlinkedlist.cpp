@@ -6,7 +6,7 @@ class MyLinkedList {
     struct Node {
         int val;
         Node* next;
-
+//constructor node the intialize the values
         Node(int x) {
             val = x;
             next = NULL;

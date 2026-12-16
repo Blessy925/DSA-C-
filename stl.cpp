@@ -14,7 +14,10 @@ void explainpair(){
 
 }
 
-
+void explainvector(){
+    vector <int> v;
+    
+}
 
 
 int main(){
