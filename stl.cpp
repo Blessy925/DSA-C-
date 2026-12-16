@@ -17,10 +17,9 @@ void explainpair(){
 void explainvector(){
     vector <int> v = {1,2,3,4,5};
 
-    v.push_back(10);
-   
-    v.emplace_back(45);
+    v.push_back(10);   
     v.push_back(2);
+    
 
     for(int x : v){
         cout << x << " ";
