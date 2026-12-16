@@ -77,9 +77,13 @@ void explainset(){
     s.insert(7);
     s.insert(6);
 
+
     for(int x : s){
         cout << x << " ";
     }
+    cout << endl;
+
+    
 
 }
 
