@@ -89,7 +89,7 @@ void explainset(){
     if(it != s.end()){
         cout << *it << " "<< "found!!";
     }else{
-        
+        cout << "not found!!";
     }
 
 
