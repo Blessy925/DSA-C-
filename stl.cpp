@@ -26,7 +26,9 @@ void explainvector(){
         cout << x << " ";
     }
 
-    cout << 
+    cout << endl;
+
+    //for loop accessingindexes
 }
 
 
