@@ -50,7 +50,7 @@ void explainvector(){
 
     // begin and end() inbuilt functions
     cout<< *v2.begin() <<" "<< *(v2.end()-1);
-
+    cout << endl;
     // removing elements
     v2.erase(v2.begin()+1);
 
