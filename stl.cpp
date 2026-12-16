@@ -39,7 +39,8 @@ void explainvector(){
         cout << *it << " ";
     }
 
-    
+    vector<int>v2(v);
+    for(int )
 }
 
 
