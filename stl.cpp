@@ -29,7 +29,7 @@ void explainvector(){
     cout << endl;
 
     //for loop accessing through indexes
-    for(int i = 0; i < v.size(); i ++){
+    for(int i = 0; i < v.size(); i ++){  // size() starts from 1
         cout << v[i] << " ";
     }
 
@@ -39,6 +39,8 @@ void explainvector(){
         cout << *it << " ";
     }
 }
+
+
 
 
 int main(){
