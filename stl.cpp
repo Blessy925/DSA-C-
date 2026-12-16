@@ -21,9 +21,7 @@ void explainvector(){
     v.push_back(2);
     v.emplace_back(45);
 
-    for(int x : v){
-        cout << x << " ";
-    }
+    
 
 }
 
