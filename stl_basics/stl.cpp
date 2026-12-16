@@ -106,7 +106,9 @@ void explainset(){
 
 }
 
-void explain
+void explainmap(){
+    
+}
 
 
 int main(){
