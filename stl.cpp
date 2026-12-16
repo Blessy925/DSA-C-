@@ -38,8 +38,10 @@ void explainvector(){
     for(auto it = v.begin(); it != v.end(); it++){
         cout << *it << " ";
     }
+    cout << endl;
 
-    vector<int>v2(v);
+    vector<int>v2(v); // pcy of vector to another vcetor
+    
     for(int y : v2){
         cout << y << " ";
     }
