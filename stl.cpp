@@ -38,6 +38,8 @@ void explainvector(){
     for(auto it = v.begin(); it != v.end(); it++){
         cout << *it << " ";
     }
+
+    cout<< v.back(1);
 }
 
 
