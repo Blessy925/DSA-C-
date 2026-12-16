@@ -22,7 +22,8 @@ void explainvector(){
     v.emplace_back(45);
     
     vector <int> :: iterator it = v.begin();
-    
+    it++;
+    cout<< *it << " ";
 
 }
 
