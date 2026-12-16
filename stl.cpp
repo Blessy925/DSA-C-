@@ -60,7 +60,9 @@ void explainvector(){
 }
 
 void explainlist(){
-    list <int> l = 
+    list <int> l = {1,2,3,45,6,7};
+    l.push_back(10);
+    
 }
 
 
