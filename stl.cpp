@@ -25,6 +25,8 @@ void explainvector(){
         cout << x ; 
     }
 
+    for(int it = )
+
 }
 
 
