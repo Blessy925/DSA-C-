@@ -21,7 +21,8 @@ void explainvector(){
     v.push_back(2);
     v.emplace_back(45);
     
-    vector <int> :: iterator
+    vector <int> :: iterator it = v.begin();
+    
 
 }
 
