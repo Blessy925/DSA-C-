@@ -35,7 +35,9 @@ void explainvector(){
 
     cout << endl;
 
-    for(auto it = v.e)
+    for(auto it = v.begin(); it != v.end(); it++){
+        cout << *it << " ";
+    }
 }
 
 
