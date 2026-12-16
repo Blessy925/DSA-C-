@@ -33,7 +33,9 @@ void explainvector(){
         cout << v[i] << " ";
     }
 
-    
+    cout << endl;
+
+    for(auto it = v.e)
 }
 
 
