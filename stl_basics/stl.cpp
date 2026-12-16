@@ -113,7 +113,7 @@ void explainmap(){
         cout << x.first<<" "<<x.second<<" ";
     }
 
-    map <int , pair<int
+    map <int , pair<int,int>>
 }
 
 
