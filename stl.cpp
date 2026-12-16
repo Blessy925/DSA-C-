@@ -17,7 +17,9 @@ void explainpair(){
 void explainvector(){
     vector <int> v = {1,2,3,4,5};
 
-    v.push_back
+    v.push_back(10);
+    v.push_back(2);
+    
 
 }
 
