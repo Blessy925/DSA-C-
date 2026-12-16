@@ -19,11 +19,11 @@ void explainvector(){
 
     v.push_back(10);
     v.push_back(2);
-    
+    v.emplace_back(45);
 
 }
 
 
 int main(){
-    explainpair();
+    explainvector();
 }
