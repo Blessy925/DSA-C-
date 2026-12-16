@@ -91,11 +91,13 @@ void explainset(){
     }else{
         cout << "not found!!";
     }
+    cout<< endl;
 
     s.erase(2);
     s.erase(s.begin() , s.find(4));
 
     cout<< s.count(2) ;
+    cout<< endl;
 
     for(int y :s){
         cout << y <<" ";
