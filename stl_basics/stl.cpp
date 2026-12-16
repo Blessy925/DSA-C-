@@ -92,6 +92,7 @@ void explainset(){
         cout << "not found!!";
     }
 
+    s.erase(2);
     
 
 
