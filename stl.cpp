@@ -22,8 +22,9 @@ void explainvector(){
     v.emplace_back(45);
 
     for(int x :v){
-        cout << x <" " << endl; 
+        cout << x << " " ; 
     }
+    cout
 
     for(int i=0; i < v.size(); i++){
         cout << v[i] << " "<< endl;
