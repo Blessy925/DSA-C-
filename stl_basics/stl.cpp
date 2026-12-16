@@ -97,7 +97,9 @@ void explainset(){
 
     cout<< s.count(2) ;
 
-    
+    for(int y :s){
+        cout << y <<" ";
+    }
 
 
 }
