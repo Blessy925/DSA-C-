@@ -40,15 +40,18 @@ void explainvector(){
     }
     cout << endl;
 
-    vector<int>v2(v); // copy of vector to another vector
+    // copy of vector to another vector
+    vector<int>v2(v); 
 
     for(int y : v2){
         cout << y << " ";
     }
     cout << endl;
-    
+
     // begin and end() inbuilt functions
     cout<< *v2.begin() <<" "<< *(v2.end()-1);
+
+    
 }
 
 
