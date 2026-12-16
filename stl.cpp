@@ -63,7 +63,8 @@ void explainlist(){
     list <int> l = {1,2,3,45,6,7};
     l.push_back(10);
     l.push_front(20);
-    l.emplace_
+    l.emplace_back(8);
+    l.emplace_front(3);
 
     for(int x : l){
         cout<< x << " ";
