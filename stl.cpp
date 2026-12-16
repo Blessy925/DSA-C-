@@ -29,7 +29,11 @@ void explainvector(){
     cout << endl;
 
     //for loop accessing through indexes
-    for(int i = 0; i <= v.si)
+    for(int i = 0; i <= v.size(); i ++){
+        cout << v[i] << " ";
+    }
+
+    
 }
 
 
