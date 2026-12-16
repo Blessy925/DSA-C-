@@ -39,7 +39,7 @@ void explainvector(){
         cout << *it << " ";
     }
 
-    cout<< v.back(1);
+    
 }
 
 
