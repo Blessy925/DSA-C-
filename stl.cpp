@@ -25,12 +25,12 @@ void explainvector(){
         cout << x ; 
     }
 
-    for(int i=0; it <v.size(); i++){
+    for(int i=0; i < v.size(); i++){
         cout << v[i] << " ";
 
     }
 
-    for(auto it = v.begin(); it != v.size()-1;it++){
+    for(auto it = v.begin(); it != v.end();it++){
         cout << *it << " ";
     }
 
