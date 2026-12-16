@@ -30,7 +30,7 @@ void explainvector(){
 
     }
 
-    for(auto it = v.begin(); it <= v.size()-1;it++){
+    for(auto it = v.begin(); it != v.size()-1;it++){
         cout << *it << " ";
     }
 
