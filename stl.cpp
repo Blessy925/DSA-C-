@@ -21,21 +21,8 @@ void explainvector(){
     v.push_back(2);
     v.emplace_back(45);
 
-    for(int x :v){
-        cout << x << " " ; 
-    }
-    cout<< endl;
-
-    for(int i=0; i < v.size(); i++){
-        cout << v[i] << " ";
-
-    }
-    cout << endl;
-
-    for(auto it = v.begin(); it != v.end();it++){
-        cout << *it << " ";
-    }
-
+    // normal range based loop
+    for()
 }
 
 
