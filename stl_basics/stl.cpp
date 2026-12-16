@@ -86,11 +86,11 @@ void explainset(){
     auto it = s.find(3);
 
     if(it != s.end()){
-        cout << *it;
+        cout << *it << found!!;
     }
-else{
+    else{
     cout << "Not found";
-}
+    }
 
 }
 
