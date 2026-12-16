@@ -83,7 +83,7 @@ void explainset(){
     }
     cout << endl;
 
-    
+    cout<< s.find(3);
 
 }
 
