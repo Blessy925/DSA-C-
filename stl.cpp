@@ -52,7 +52,7 @@ void explainvector(){
     cout<< *v2.begin() <<" "<< *(v2.end()-1);
     cout << endl;
     // removing elements
-    v2.erase(v2.begin()+1, v2.begin()+2);
+    v2.erase(v2.begin(), v2.begin()+2);
 
     for(int z : v2){
         cout<< z << " ";
