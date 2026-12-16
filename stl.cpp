@@ -75,7 +75,11 @@ void explainset(){
     set <int> s = {1,2,3,4,5,5,6};
 
     s.insert(7);
-    
+    s.insert(6);
+
+    for(int x : s){
+        cout << s << " ";
+    }
 
 }
 
@@ -83,5 +87,5 @@ void explainset(){
 
 
 int main(){
-    explainlist();
+    explainset();
 }
