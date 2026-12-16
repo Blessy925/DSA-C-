@@ -53,6 +53,10 @@ void explainvector(){
 
     // removing elements
     v2.erase(v2.begin()+1);
+
+    for(int z : v2){
+        cout<< 
+    }
 }
 
 
