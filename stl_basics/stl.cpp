@@ -84,7 +84,11 @@ void explainset(){
     cout << endl;
 
     //finding elements
-    auto it = s.find(5)
+    auto it = s.find(5);
+
+    if(it != s.end()){
+        cout << *it << " "
+    }
 
 }
 
