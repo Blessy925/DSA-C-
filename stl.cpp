@@ -25,7 +25,10 @@ void explainvector(){
         cout << x ; 
     }
 
-    for(int it = v.begin(), it < v.size()-1 , it++)
+    for(int it = v.begin(), it < v.size()-1 , it++){
+        cout << it ;
+
+    }
 
 }
 
