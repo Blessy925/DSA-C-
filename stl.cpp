@@ -40,8 +40,8 @@ void explainvector(){
     }
     cout << endl;
 
-    vector<int>v2(v); // pcy of vector to another vcetor
-    
+    vector<int>v2(v); // copy of vector to another vector
+
     for(int y : v2){
         cout << y << " ";
     }
