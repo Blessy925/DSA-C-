@@ -40,7 +40,9 @@ void explainvector(){
     }
 
     vector<int>v2(v);
-    for(int )
+    for(int y : v2){
+        cout << y << " ";
+    }
 }
 
 
