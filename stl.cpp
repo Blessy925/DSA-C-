@@ -46,7 +46,7 @@ void explainvector(){
         cout << y << " ";
     }
     cout << endl;
-
+ 
     cout<< *v2.begin() <<" "<< *(v2.end()-1);
 }
 
