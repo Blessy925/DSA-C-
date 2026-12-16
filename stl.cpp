@@ -22,7 +22,11 @@ void explainvector(){
     v.emplace_back(45);
 
     // normal range based loop
-    for()
+    for(int x : v){
+        cout << x << " ";
+    }
+
+    cout << 
 }
 
 
