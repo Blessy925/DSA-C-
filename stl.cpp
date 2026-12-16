@@ -28,7 +28,8 @@ void explainvector(){
 
     cout << endl;
 
-    //for loop accessingindexes
+    //for loop accessing through indexes
+    for(int i = 0; i <= v.si)
 }
 
 
