@@ -60,7 +60,7 @@ void explainvector(){
 }
 
 void explainlist(){
-    
+    list <int> l = 
 }
 
 
