@@ -83,7 +83,14 @@ void explainset(){
     }
     cout << endl;
 
-    cout<< s.find(3);
+    auto it = s.find(3);
+
+    if(it != s.end()){
+        cout << *it;
+    }
+else{
+    cout << "Not found";
+}
 
 }
 
