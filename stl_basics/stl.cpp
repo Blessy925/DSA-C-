@@ -93,7 +93,7 @@ void explainset(){
     }
 
     s.erase(2);
-    
+    s.erase(s.begin() , s.find(4));
 
 
 }
