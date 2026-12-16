@@ -107,7 +107,7 @@ void explainset(){
 }
 
 void explainmap(){
-    
+    map <int,int> m = {{1,2},}
 }
 
 
