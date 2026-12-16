@@ -74,5 +74,5 @@ void explainlist(){
 
 
 int main(){
-    explainvector();
+    explainlist();
 }
