@@ -38,7 +38,7 @@ public:
         rear = newnode;
 
     }
-bool offer(){
+    bool offer(){
         Node* newnode = new Node(val);
 
         if(rear == NULL){
@@ -52,6 +52,7 @@ bool offer(){
         }
 
     }
+
 
 
 }
