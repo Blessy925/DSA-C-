@@ -68,6 +68,9 @@ class queue{
                 rear = NULL;
             }
 
+            delete temp;
+            return val;
+
 
         }
 
