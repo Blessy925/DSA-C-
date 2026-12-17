@@ -46,8 +46,10 @@ bool offer(){
         return;
     }
     else{
+        rear->next = newnode;
+        rear = newnode;
 
     }
 
-  }
+    }
 }
