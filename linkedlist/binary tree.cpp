@@ -6,5 +6,6 @@ class binaryTree{
 
     int data ;
     Node* next;
-    Node
+    Node* prev;
+    
 }
