@@ -30,15 +30,15 @@ class queue{
 
             if(rear == NULL){
                 front = rear = newnode;
-            return;
+                return;
+
+            }
+
+            rear->next = newnode;
+            rear = newnode;
 
         }
-
-        rear->next = newnode;
-        rear = newnode;
-
-    }
-    bool offer(){
+        bool offer(){
         Node* newnode = new Node(val);
 
         if(rear == NULL){
