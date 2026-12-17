@@ -75,7 +75,12 @@ class queue{
         }
 
         int peek(){
-            if(front == NULL)
+            if(front == NULL){
+                return -1;
+
+            }
+
+            return front->data;
         }
 
 
