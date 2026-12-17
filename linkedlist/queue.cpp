@@ -26,7 +26,9 @@ public:
     }
 
     void add(int val){
-        Node* newnode = 
+        Node* newnode = new Node(val);
+
+        if(rear = front = )
 
     }
 }
