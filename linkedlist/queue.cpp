@@ -20,16 +20,16 @@ class queue{
     Node* front;
     Node* rear;
 
-public:
-    queue(){
-        front = rear = NULL;
-    }
+   public:
+        queue(){
+            front = rear = NULL;
+        }
 
-    void add(int val){
-        Node* newnode = new Node(val);
+        void add(int val){
+            Node* newnode = new Node(val);
 
-        if(rear == NULL){
-            front = rear = newnode;
+            if(rear == NULL){
+                front = rear = newnode;
             return;
 
         }
