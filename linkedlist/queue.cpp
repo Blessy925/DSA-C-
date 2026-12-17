@@ -38,5 +38,7 @@ public:
         rear = newnode;
 
     }
+bool offer(){
     
+}
 }
