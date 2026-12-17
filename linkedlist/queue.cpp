@@ -29,9 +29,12 @@ public:
         Node* newnode = new Node(val);
 
         if(rear == NULL){
-            front = r
+            front = rear = newnode;
+            return;
 
         }
+
+        
 
     }
 }
