@@ -5,7 +5,7 @@ using namespace std;
 class binaryTree{
 
     int data ;
-    Node* next;
-    Node* prev;
-    
+    Node* l;
+    Node* right;
+
 }
