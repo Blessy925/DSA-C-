@@ -20,7 +20,7 @@ class queue{
     Node* front;
     Node* rear;
 
-   public:
+       public:
         queue(){
             front = rear = NULL;
         }
@@ -56,7 +56,11 @@ class queue{
 
         int poll(){
 
-            if(fron)
+            if(front == NULL){
+                return -1;
+            }
+
+
         }
 
 
