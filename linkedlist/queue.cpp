@@ -54,7 +54,11 @@ class queue{
 
         }
 
-        
+        int poll(){
+            
+        }
+
+
 
 
 
