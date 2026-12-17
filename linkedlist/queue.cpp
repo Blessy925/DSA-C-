@@ -26,6 +26,7 @@ public:
     }
 
     void add(int val){
+        Node* newnode = 
 
     }
 }
