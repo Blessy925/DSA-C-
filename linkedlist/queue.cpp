@@ -1,92 +1,96 @@
-#include<bits/stdc++.h>
-
+#include <bits/stdc++.h>
 using namespace std;
 
-
-class Node{
+class Node {
+public:
     int data;
     Node* next;
 
-    //constructor
-
-    Node(int val){
+    Node(int val) {
         data = val;
         next = NULL;
     }
-
 };
 
-class queue{
+class Queue {
     Node* front;
     Node* rear;
 
-    public:
-        queue(){
-            front = rear = NULL;
+public:
+    Queue() {
+        front = rear = NULL;
+    }
+
+    // Insert element
+    void enqueue(int val) {
+        Node* newNode = new Node(val);
+
+        if (rear == NULL) {
+            front = rear = newNode;
+            return;
         }
 
-        void add(int val){
-            Node* newnode = new Node(val);
+        rear->next = newNode;
+        rear = newNode;
+    }
 
-            if(rear == NULL){
-                front = rear = newnode;
-                return;
-
-            }
-
-            rear->next = newnode;
-            rear = newnode;
-
-        }
-        bool offer(){
-            Node* newnode = new Node(val);
-
-            if(rear == NULL){
-                front = rear = NULL;
-                return;
-            }
-            else{
-                rear->next = newnode;
-                rear = newnode;
-  
-            }
-            return true;
-
+    // Delete element
+    void dequeue() {
+        if (front == NULL) {
+            cout << "Queue is empty\n";
+            return;
         }
 
-        int poll(){
+        Node* temp = front;
+        front = front->next;
 
-            if(front == NULL){
-                return -1;
-            }
-            Node* temp = front;
-            int val = temp->data;
-
-            front = front->next;
-
-            if(front == NULL){
-                rear = NULL;
-            }
-
-            delete temp;
-            return val;
-
-
+        if (front == NULL) {
+            rear = NULL;
         }
 
-        int peek(){
-            if(front == NULL){
-                return -1;
+        delete temp;
+    }
 
-            }
-
-            return front->data;
+    // Get front element
+    int peek() {
+        if (front == NULL) {
+            cout << "Queue is empty\n";
+            return -1;
         }
 
+        return front->data;
+    }
 
+    // Display queue
+    void display() {
+        Node* temp = front;
 
+        while (temp != NULL) {
+            cout << temp->data << " ";
+            temp = temp->next;
+        }
 
+        cout << endl;
+    }
+};
 
+int main() {
+    Queue q;
 
+    q.enqueue(10);
+    q.enqueue(20);
+    q.enqueue(30);
+    q.enqueue(40);
 
+    cout << "Queue: ";
+    q.display();
+
+    q.dequeue();
+
+    cout << "After dequeue: ";
+    q.display();
+
+    cout << "Front element: " << q.peek();
+
+    return 0;
 }
