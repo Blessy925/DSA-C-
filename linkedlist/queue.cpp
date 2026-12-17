@@ -20,7 +20,7 @@ class queue{
     Node* front;
     Node* rear;
 
-       public:
+    public:
         queue(){
             front = rear = NULL;
         }
@@ -63,6 +63,10 @@ class queue{
             int val = temp->data;
 
             front = front->next;
+
+            if(front == NULL){
+                rear = NULL;
+            }
 
 
         }
