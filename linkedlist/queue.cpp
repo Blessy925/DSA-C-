@@ -28,7 +28,10 @@ public:
     void add(int val){
         Node* newnode = new Node(val);
 
-        if(rear = front = )
+        if(rear == NULL){
+            front = r
+
+        }
 
     }
 }
