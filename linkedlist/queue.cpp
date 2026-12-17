@@ -55,7 +55,8 @@ class queue{
         }
 
         int poll(){
-            
+
+            if(fron)
         }
 
 
