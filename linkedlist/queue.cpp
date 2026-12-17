@@ -39,17 +39,17 @@ class queue{
 
         }
         bool offer(){
-        Node* newnode = new Node(val);
+            Node* newnode = new Node(val);
 
-        if(rear == NULL){
-            front = rear = NULL;
-            return;
-        }
-        else{
-            rear->next = newnode;
-            rear = newnode;
-
-        }
+            if(rear == NULL){
+                front = rear = NULL;
+                return;
+            }
+            else{
+                rear->next = newnode;
+                rear = newnode;
+  
+            }
 
     }
 
