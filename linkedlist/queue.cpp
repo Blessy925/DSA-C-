@@ -59,7 +59,10 @@ class queue{
             if(front == NULL){
                 return -1;
             }
-            Node* temp = 
+            Node* temp = front;
+            int val = temp->data;
+
+            front = front->next;
 
 
         }
