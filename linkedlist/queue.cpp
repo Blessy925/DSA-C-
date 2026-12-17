@@ -19,5 +19,6 @@ class Node{
 class queue{
     Node* front;
     Node* rear;
-    
+public:
+    queue 
 }
