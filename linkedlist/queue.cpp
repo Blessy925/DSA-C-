@@ -35,7 +35,8 @@ public:
         }
 
         rear->next = newnode;
-        
+        rear = newnode;
 
     }
+    
 }
