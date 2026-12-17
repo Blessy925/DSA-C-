@@ -41,7 +41,13 @@ public:
 bool offer(){
     Node* newnode = new Node(val);
 
-    if(rear == NULL)
+    if(rear == NULL){
+        front = rear = NULL;
+        return;
+    }
+    else{
 
-}
+    }
+
+  }
 }
