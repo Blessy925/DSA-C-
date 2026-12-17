@@ -39,7 +39,7 @@ public:
 
     }
 bool offer(){
-    Node* newnode = new Node(val);
+        Node* newnode = new Node(val);
 
     if(rear == NULL){
         front = rear = NULL;
@@ -49,7 +49,9 @@ bool offer(){
         rear->next = newnode;
         rear = newnode;
 
-    }
+     }
 
     }
+
+
 }
