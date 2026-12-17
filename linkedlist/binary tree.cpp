@@ -2,4 +2,9 @@
 
 using namespace std;
 
-class binary
+class binaryTree{
+
+    int data ;
+    Node* next;
+    Node
+}
