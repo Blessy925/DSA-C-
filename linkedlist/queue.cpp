@@ -19,9 +19,13 @@ class Node{
 class queue{
     Node* front;
     Node* rear;
-    
+
 public:
     queue(){
         front = rear = NULL;
+    }
+
+    void add(int val){
+
     }
 }
