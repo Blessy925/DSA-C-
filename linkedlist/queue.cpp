@@ -50,10 +50,11 @@ class queue{
                 rear = newnode;
   
             }
+        return true;
 
     }
 
-    
+
 
 
 
