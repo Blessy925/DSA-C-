@@ -39,6 +39,7 @@ public:
 
     }
 bool offer(){
+    Node* newnode = new Node;
     
 }
 }
