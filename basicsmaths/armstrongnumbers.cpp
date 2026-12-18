@@ -14,5 +14,6 @@ int main(){
         sum = sum + (last * last * last);
         n = n/10;
     }
+    
 
 }
