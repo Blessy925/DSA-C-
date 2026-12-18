@@ -4,7 +4,7 @@ uisng namespace std;
 int main(){
     int n;
     cin >> n;
-    int dup = n;
+    
     int reverse = 0;
 
     while(n>0){
@@ -13,5 +13,8 @@ int main(){
         n = n/10;
 
     }
-    
+
+    if(dup == reverse){
+
+    }
 }
