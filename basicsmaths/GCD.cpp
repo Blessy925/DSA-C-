@@ -5,7 +5,9 @@ using namespace std;
 int gcd(int a , int b){
 
     while(a > 0 && b > 0){
-        if()
+        if(a>b){
+            a = a %b;
+        }
 
     }
 }
