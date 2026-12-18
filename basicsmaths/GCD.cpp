@@ -2,4 +2,7 @@
 
 using namespace std;
 
-int 
+int gcd(int a , int b){
+
+    
+}
