@@ -18,6 +18,8 @@ int main(){
     }
     if(count == 2){
         cout << "it is a prime number!!";
+    }else{
+
+        cout<<"it is not prime number!!";
     }
-    cout<<"it is not prime number!!";
 }
