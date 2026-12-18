@@ -26,5 +26,5 @@ int main(){
     cin>>a;
     cin>>b;
 
-    g
+    gcd(a,b);
 }
