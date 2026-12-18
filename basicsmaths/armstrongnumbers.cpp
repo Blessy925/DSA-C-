@@ -14,6 +14,9 @@ int main(){
         sum = sum + (last * last * last);
         n = n/10;
     }
-    
+
+    if(dup == sum){
+        cout<< "it is armstrong number!!"
+    }
 
 }
