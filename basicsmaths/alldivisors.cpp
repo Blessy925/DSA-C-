@@ -3,6 +3,7 @@
 using namespace std;
 
 void printdivisors(int n){
+    vector<int> v;
     
 }
 
