@@ -17,7 +17,9 @@ void printdivisors(int n){
         
     }
     sort(v.begin(),v.end());
-    for()
+    for(auto it : v){
+        cout<< it <<" ";
+    }
 }
 
 int main(){
