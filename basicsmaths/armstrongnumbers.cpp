@@ -10,6 +10,8 @@ int main(){
 
     while(n>0){
         int last = n % 10;
-        sum = sum + 
+        sum = sum + (last * last * last);
+        n = n/10;
     }
+    
 }
