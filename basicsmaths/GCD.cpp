@@ -20,4 +20,11 @@ int gcd(int a , int b){
     }
 }
 
-int ma
+int main(){
+    int a ;
+    int b;
+    cin>>a;
+    cin>>b;
+
+    g
+}
