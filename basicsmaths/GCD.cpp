@@ -1,31 +1,36 @@
-#include<bits/stdc++.h>
 
+#include<bits/stdc++.h>
 using namespace std;
 
-int gcd(int a , int b){
+int gcd(int a, int b){
 
     while(a > 0 && b > 0){
-        if(a>b){
+        if(a > b){
             a = a % b;
-        }else{
+        }
+        else{
             b = b % a;
         }
     }
 
-        if(a == 0){
-            return a;
-        }else{
-            return b;
-        }
-
-   
+    if(a == 0){
+        return b;
+    }
+    else{
+        return a;
+    }
 }
 
 int main(){
-    int a ;
-    int b;
-    cin>> "enter a:" >> a ;
-    cin>> "enter b:" >> b;
+    int a, b;
 
-    gcd(a,b);
+    cout << "Enter a: ";
+    cin >> a;
+
+    cout << "Enter b: ";
+    cin >> b;
+
+    cout << "GCD = " << gcd(a, b);
+
+    return 0;
 }
