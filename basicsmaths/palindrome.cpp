@@ -18,5 +18,8 @@ int main(){
     if(dup == reverse){
         cout<< "it is palindrome!!";
     }
+    else{
+        cout<< "it is not palindrome!!";
+    }
 
 }
