@@ -11,7 +11,13 @@ int gcd(int a , int b){
             b = b % a;
         }
 
-        if
+        if(a == 0){
+            return a;
+        }else{
+            return b;
+        }
 
     }
 }
+
+int ma
