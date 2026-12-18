@@ -2,7 +2,9 @@
 
 using namespace std;
 
-void 
+void printdivisors(int n){
+    
+}
 
 int main(){
   
