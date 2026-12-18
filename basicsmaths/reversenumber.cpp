@@ -7,5 +7,7 @@ int main(){
     int dup = n;
     int reverse = 0;
 
-    while
+    while(n>0){
+        int last = 
+    }
 }
