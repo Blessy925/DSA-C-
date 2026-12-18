@@ -24,8 +24,8 @@ int gcd(int a , int b){
 int main(){
     int a ;
     int b;
-    cin>>a;
-    cin>>b;
+    cin>>"enter a:">>a;
+    cin>>"b;
 
     gcd(a,b);
 }
