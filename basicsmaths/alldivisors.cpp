@@ -4,7 +4,12 @@ using namespace std;
 
 void printdivisors(int n){
     vector<int> v;
-    
+
+    for(int i =1;i<sqrt(n);i++){
+        if(n%i ==0){
+            
+        }
+    }
 }
 
 int main(){
