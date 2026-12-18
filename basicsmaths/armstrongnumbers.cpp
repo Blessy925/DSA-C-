@@ -16,9 +16,8 @@ int main(){
     }
 
     if(dup == sum){
-        cout<< "it is armstrong number!!"
-    }
-    else{
+        cout<< "it is armstrong number!!";
+    }else{
         cout<< "it is not armstrong number!!";
     }
 
