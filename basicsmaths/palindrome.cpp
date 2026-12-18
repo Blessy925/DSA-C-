@@ -12,7 +12,11 @@ int main(){
     while(n>0){
         int last = n%10;
         reverse = (reverse*10)+last;
-        
+        n = n/10;
+    }
+
+    if(dup == reverse){
+        cout<< "it is palindrome!!";
     }
 
 }
