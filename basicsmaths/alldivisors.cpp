@@ -16,7 +16,7 @@ void printdivisors(int n){
         }
         
     }
-    sort(v.begin())
+    sort(v.begin(),v.end());
 }
 
 int main(){
