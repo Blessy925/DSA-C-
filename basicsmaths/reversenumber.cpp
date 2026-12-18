@@ -14,7 +14,5 @@ int main(){
 
     }
 
-    if(dup == reverse){
-
-    }
+    cout<< reverse;
 }
