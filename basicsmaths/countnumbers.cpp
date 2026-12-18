@@ -9,8 +9,12 @@ int main(){
 
     while(n>0){
         int last = n%10;
-        count = count
+        count = count+1;
+        n = n/10;
+
 
     }
+
+    cout<<
 }
 
