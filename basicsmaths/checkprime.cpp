@@ -16,6 +16,8 @@ int main(){
                         
         }
     }
-    cout
+    if(count == 2){
+        
     }
+    
 }
