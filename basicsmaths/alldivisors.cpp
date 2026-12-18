@@ -20,6 +20,8 @@ void printdivisors(int n){
 }
 
 int main(){
-  
+    int n;
+    cin > n;
+  printdivisors(n);
 
 }
