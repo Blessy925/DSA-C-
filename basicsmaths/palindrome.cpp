@@ -15,6 +15,7 @@ int main(){
         n = n/10;
     }
     cout<< endl;
+    
     if(dup == reverse){
         cout<< "it is palindrome!!";
     }else{
