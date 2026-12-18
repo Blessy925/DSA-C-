@@ -3,5 +3,8 @@
 using namespace std;
 
 int main(){
-    iny 
+    int n;
+    cin>> n;
+
+    
 }
