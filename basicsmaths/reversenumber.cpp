@@ -8,6 +8,7 @@ int main(){
     int reverse = 0;
 
     while(n>0){
-        int last = 
+        int last = n % 10 ;
+        
     }
 }
