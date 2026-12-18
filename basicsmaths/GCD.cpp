@@ -10,6 +10,7 @@ int gcd(int a , int b){
         }else{
             b = b % a;
         }
+    }
 
         if(a == 0){
             return a;
@@ -17,7 +18,7 @@ int gcd(int a , int b){
             return b;
         }
 
-    }
+   
 }
 
 int main(){
