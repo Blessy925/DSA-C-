@@ -17,11 +17,12 @@ void printdivisors(int n){
         
     }
     sort(v.begin(),v.end());
+    for()
 }
 
 int main(){
     int n;
-    cin > n;
+    cin >> n;
   printdivisors(n);
 
 }
