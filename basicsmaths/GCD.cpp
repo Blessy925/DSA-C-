@@ -9,7 +9,10 @@ int gcd(int a , int b){
             a = a % b;        
         } b= b % a;
 
-        if( a =)
+        if( a == 0){
+            return a;
+        }
+        return b;
     }
 }
 int main(){
