@@ -15,5 +15,7 @@ void printodd(int n){
 }
 
 int main(){
-    printodd();
+    int n ;
+    cin>> n;
+    printodd(n);
 }
