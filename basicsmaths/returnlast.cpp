@@ -8,8 +8,11 @@ int main(){
 
     while(n > 0){
       int last = n % 10;
-      if(n>)
+      if(n>largest){
+        largest = n;
+      }
     }
+    cout<< largest;
     
 
 } 
