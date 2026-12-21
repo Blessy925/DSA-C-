@@ -6,6 +6,7 @@ int main(){
     cin >> n;
 
     while(n > 0){
-        int last = n
+        int last = n % 10;
+        cout << last;
     }
 }
