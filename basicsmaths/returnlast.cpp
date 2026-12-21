@@ -7,6 +7,7 @@ int main(){
 
     while(n > 0){
         int last = n % 10;
-        cout << last;
+        
     }
+    
 }
