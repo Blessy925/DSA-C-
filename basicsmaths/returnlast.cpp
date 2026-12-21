@@ -9,5 +9,6 @@ int main(){
         int last = n % 10;
         
     }
-    
+    cout<<last;
+
 }
