@@ -9,13 +9,14 @@ void printodd(int n){
         if(last % 2 != 0){
             count++;
         }
-
+        n= n/10;
     }
     cout<< count ;
 }
 
 int main(){
-    int n ;
+    int n;
     cin>> n;
+    
     printodd(n);
 }
