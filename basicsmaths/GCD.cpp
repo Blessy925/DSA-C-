@@ -8,7 +8,7 @@ int gcd(int a , int b){
         if(a>b){
             a = a % b;        
         }
-        b= b % a;
+        b = b % a;
 
         
     }
