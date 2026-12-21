@@ -7,7 +7,9 @@ int gcd(int a , int b){
     while(a > 0 && b > 0){
         if(a>b){
             a = a % b;        
-        }
+        } b= b % a;
+
+        if( a =)
     }
 }
 int main(){
