@@ -13,9 +13,9 @@ int gcd(int a , int b){
         
     }
     if( a == 0){
-            return a;
-        }
-        return b;
+        return a;
+    }
+    return b;
 }
 int main(){
     int a, b;
