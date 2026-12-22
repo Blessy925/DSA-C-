@@ -10,6 +10,7 @@ class solution{
         }
         return factorial(n-1, fact*n);
        }
+       return fact;
 }
 
 int main(){
