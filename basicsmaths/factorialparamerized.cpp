@@ -8,7 +8,7 @@ class solution{
         if(n==0){
             return;
         }
-        return factorial(n-1;fact*n);
+        return factorial(n-1, fact*n);
        }
 }
 
@@ -16,5 +16,5 @@ int main(){
     
     solution obj;
 
-    cout<< obj.factorial(n)<<endl;
+    cout<< obj.factorial(5,1)<<endl;
 }
