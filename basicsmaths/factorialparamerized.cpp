@@ -11,3 +11,12 @@ class solution{
         return factorial(n-1;fact*n);
        }
 }
+
+int main(){
+    int n;
+    cin>> n;
+
+    solution obj;
+
+    cout<< obj.
+}
