@@ -8,6 +8,6 @@ class solution{
         if(n==0){
             return;
         }
-        
+        return factorial(n-1;fact*n);
        }
 }
