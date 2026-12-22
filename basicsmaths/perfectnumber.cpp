@@ -5,9 +5,9 @@ using namespace std;
 class solution{
     public:
        
-    bool iscomparater(int n){
+    bool isperfectnumber(int n){
         int sum = 0;
-        if(n == 0){
+        if(n < 1){
             return 1;
         }
 
