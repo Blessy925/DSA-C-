@@ -13,9 +13,7 @@ class solution{
 }
 
 int main(){
-    int n;
-    cin>> n;
-
+    
     solution obj;
 
     cout<< obj.factorial(n)<<endl;
