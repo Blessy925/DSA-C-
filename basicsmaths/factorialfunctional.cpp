@@ -19,5 +19,5 @@ int main(){
 
     solution obj;
 
-    cout<<
+    cout<< obj.factorial(n) << endl;
 }
