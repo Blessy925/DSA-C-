@@ -22,5 +22,5 @@ int main(){
 
     solution.obj;
 
-    cout<< obj.factorial(n)
+    cout<< obj.factorial(n)<<
 }
