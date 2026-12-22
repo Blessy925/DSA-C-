@@ -9,6 +9,15 @@ class solution{
         if(n == 1){
             return 1;
         }
-        return factorial(n) * factorial
+        return factorial(n) * factorial(n-1);
     }
+};
+
+int main(){
+    int n;
+    cin >> n;
+
+    solution obj;
+
+    cout<<
 }
