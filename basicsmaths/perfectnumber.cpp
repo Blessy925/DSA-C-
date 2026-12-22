@@ -28,5 +28,5 @@ int main(){
 
     solution obj;
 
-    cout<< obj.isperfectnumber(n)
+    cout<< obj.isperfectnumber(n) ? "false" : "<<endl;
 }
