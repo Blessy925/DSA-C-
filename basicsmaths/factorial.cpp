@@ -20,7 +20,7 @@ int main(){
     int n;
     cin >> n;
 
-    solution.obj;
+    solution.obj();
 
-    cout<< obj.factorial(n)<<
+    cout<< obj.factorial(n)<< endl;
 }
