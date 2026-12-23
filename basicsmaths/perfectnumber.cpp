@@ -7,7 +7,9 @@ class solution{
        
       bool isperfect(int n){
         if(n <= 1){
-            
+            return false;
         }
+
+        for(int i = )
       }
 }
