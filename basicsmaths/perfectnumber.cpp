@@ -23,7 +23,7 @@ class solution{
         }
         return sum == n;
       }
-}
+};
 
 int main(){
     int n ;
@@ -31,5 +31,5 @@ int main(){
 
     solution obj;
 
-    cout<< (obj.isperfect(n) ? "true" : "false"
+    cout<< (obj.isperfect(n) ? "true" : "false") << endl;
 }
