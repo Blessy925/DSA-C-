@@ -4,14 +4,16 @@ using namespace std;
 
 class solution{
     public:
+    int sum = 1;
        
       bool isperfect(int n){
         if(n <= 1){
             return false;
         }
 
-        for(int i =  2; i*i <= n; i++){
-            
+        for(int i = 2; i*i <= n; i++){
+
+
         }
       }
 }
