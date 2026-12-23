@@ -16,10 +16,9 @@ class solution{
                 if(i * i == n){
                     return sum += i;
                 }
-                return sum += 
+                return sum += i + (n/i);
                 
             }
-
 
         }
       }
