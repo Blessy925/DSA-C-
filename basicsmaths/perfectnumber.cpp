@@ -31,5 +31,5 @@ int main(){
 
     solution obj;
 
-    cout<< obj.
+    cout<< (obj.isperfect(n) ? "true" : "false"
 }
