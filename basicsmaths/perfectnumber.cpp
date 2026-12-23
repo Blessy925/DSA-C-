@@ -5,5 +5,9 @@ using namespace std;
 class solution{
     public:
        
-      int 
+      bool isperfect(int n){
+        if(n <= 1){
+            
+        }
+      }
 }
