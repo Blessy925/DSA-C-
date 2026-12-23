@@ -25,4 +25,11 @@ class solution{
       }
 }
 
-int 
+int main(){
+    int n ;
+    cin>> n;
+
+    solution obj;
+
+    cout<< obj.
+}
