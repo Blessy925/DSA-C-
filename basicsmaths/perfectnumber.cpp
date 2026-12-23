@@ -10,6 +10,8 @@ class solution{
             return false;
         }
 
-        for(int i = )
+        for(int i =  2; i*i <= n; i++){
+            
+        }
       }
 }
