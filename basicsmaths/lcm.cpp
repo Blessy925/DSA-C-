@@ -25,7 +25,7 @@ int main(){
     int b = 5;
 
     solution obj;
-    cout<< obj.lcm()
+    cout<< obj.lcm(a,b)<<endl;
 
 }
 
