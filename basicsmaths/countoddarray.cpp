@@ -17,4 +17,10 @@ class arrays{
             return countodd;
         }
         
+};
+
+int main(){
+    vector<int> nums =  {1,2,3,4,5};
+
+    
 }
