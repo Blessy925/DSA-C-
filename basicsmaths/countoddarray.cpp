@@ -20,7 +20,10 @@ class arrays{
 };
 
 int main(){
-    
+
+    vector<int> nums = {23,45,67,3,5};
+
+    cout
 }
 
 
