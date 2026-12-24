@@ -5,7 +5,7 @@ using namespace std;
 class arrays{
     public:
 
-        long long countodd( vector<int>& num){
+        long long countodd(const vector<int>& num){
 
             int countodd = 0;
 
@@ -27,7 +27,7 @@ int main(){
     for(int x : nums){
         cout<< x <<" ";
     }
-    
+    cout<< endl;
 
     arrays obj;
 
