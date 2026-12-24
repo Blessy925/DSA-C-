@@ -6,7 +6,10 @@ class solution{
     public:
 
         long long sumofarray(const vector<int>& num){
-            
+
+            long long sum = 0;
+
+            for(int x : num)
         }
 }
 
