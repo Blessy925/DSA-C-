@@ -9,5 +9,10 @@ class solution{
         a = b;
         b = rem;
       }
+      return a;
+};
+
+int main(){
+    
 }
 
