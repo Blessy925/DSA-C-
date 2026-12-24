@@ -26,7 +26,7 @@ int main(){
     cout<< "Given array:";
 
     for(auto j : nums){
-        cout << j;
+        cout << j <<" ";
     }
     cout<< endl;
 
