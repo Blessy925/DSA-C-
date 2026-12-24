@@ -23,7 +23,9 @@ class solution{
 
     bool sorting(const vector<int>& num){
 
-        for(int i = 0 ; i< num.)
+        for(int i = 0 ; i< num.size()-1 ; i++){
+            
+        }
     }
 }
 
