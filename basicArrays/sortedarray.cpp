@@ -32,7 +32,7 @@ class solution{
         }
         return true;
     }
-}
+};
 
 int main(){
 
@@ -45,7 +45,7 @@ int main(){
     }
     cout<<endl;
 
-    arrays obj;
+    solution obj;
 
     cout<< (obj.sorting(nums) ? "true" :"false") <<endl;
 }
