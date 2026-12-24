@@ -23,7 +23,11 @@ int main(){
 
     vector<int> nums = {23,45,67,3,5};
 
-    cout
+    cout<< "Given array:";
+
+    arrays obj;
+
+    cout<< obj.
 }
 
 
