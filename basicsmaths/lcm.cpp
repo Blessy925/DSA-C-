@@ -25,5 +25,5 @@ int main(){
 
     solution obj;
 
-    cout<< 
+    cout<< obj.lcm(a,b)<<endl;
 }
