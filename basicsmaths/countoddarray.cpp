@@ -25,6 +25,8 @@ int main(){
 
     cout<< "Given array:";
 
+    for(int)
+
     arrays obj;
 
     cout<< obj.countodd(nums) << endl;
