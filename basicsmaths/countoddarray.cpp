@@ -5,6 +5,6 @@ using namespace std;
 class arrays{
     public:
 
-        long long 
+        long long countodd(const vector<int>)
         
 }
