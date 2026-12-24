@@ -11,5 +11,8 @@ class solution{
                 a = b;
                 b = rem;
             }
+            return a;
         }
+
+        long long lcm
 }
