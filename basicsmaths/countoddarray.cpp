@@ -9,8 +9,8 @@ class arrays{
 
             int countodd = 0;
 
-            for(auto i : num){
-                if(num % i != 0){
+            for(int i : num){
+                if(num % 2 != 0){
                     countodd++;
                 }
             }
