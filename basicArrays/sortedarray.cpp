@@ -19,7 +19,9 @@ class arrays{
 
 class solution{
 
-    p
+    public:
+
+    bool sorting(const vector<int>& num)
 }
 
 int main(){
