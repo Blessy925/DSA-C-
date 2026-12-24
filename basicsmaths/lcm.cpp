@@ -9,8 +9,12 @@ class solution{
         while(b != 0){
             a = a % b;
             a = b;
-            
-
+            b = rem;
         }
        }
+       return a;
+
+       public:
+
+         long long c
 }
