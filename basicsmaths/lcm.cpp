@@ -16,5 +16,7 @@ class solution{
 
        public:
 
-         long long c
+         long long lcm(int n1 ,  int n2){
+            return 1LL * 
+         }
 }
