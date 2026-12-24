@@ -10,8 +10,11 @@ class arrays{
             int countodd = 0;
 
             for(int i : num){
-                if(num)
+                if(num % i != 0){
+                    countodd++
+                }
             }
+            return countodd;
         }
         
 }
