@@ -6,6 +6,7 @@ class arrays{
     public:
         
         long long countodd(const vector<int>& num){
+
             
         }
 
