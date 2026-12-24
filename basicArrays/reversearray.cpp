@@ -2,4 +2,8 @@
 
 using namespace std;
 
-class 
+class solution{
+    public:
+        
+       
+}
