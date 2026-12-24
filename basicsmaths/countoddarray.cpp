@@ -7,7 +7,13 @@ class arrays{
         
         long long countodd(const vector<int>& num){
 
-            
+            long long oddcount = 0;
+
+            for(auto i : num){
+                if(i % 2 != 0){
+                    cout<<
+                }
+            }
         }
 
 }
