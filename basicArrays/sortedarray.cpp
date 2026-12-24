@@ -47,5 +47,5 @@ int main(){
 
     arrays obj;
 
-    cout<< (obj.sortedarray(nums) ? "true" :"false") <<endl;
+    cout<< (obj.sorting(nums) ? "true" :"false") <<endl;
 }
