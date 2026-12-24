@@ -14,5 +14,7 @@ class solution{
             return a;
         }
 
-        long long lcm
+        long long lcm(int n1 , int n2){
+            
+        }
 }
