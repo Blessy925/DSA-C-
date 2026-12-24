@@ -1,4 +1,6 @@
 #include<bits/stdc++.h>
 
-using nmaespace std;
+using namespace std;
+
+
 
