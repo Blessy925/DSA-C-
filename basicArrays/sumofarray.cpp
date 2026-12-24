@@ -21,12 +21,13 @@ class arrays{
 int main(){
 
     vector<int> nums = {1,2,-3,-4,-5};
+    
+     for(auto i : nums){
+        cout<< nums[i];
+    }
 
     arrays obj;
 
-    for(auto i : nums){
-        cout<< nums[i];
-    }
     cout<<endl;
 
     cout<<"Array Sum:  " << obj.sumofarray(nums) << endl;
