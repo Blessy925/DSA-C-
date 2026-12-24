@@ -22,7 +22,7 @@ int main(){
 
     vector<int> nums = {1,2,-3,-4,-5};
 
-    array obj;
+    arrays obj;
 
-    cout<<"Array Sum:" << obj.sumofarray(nums) << endl;
+    cout<<"Array Sum:  " << obj.sumofarray(nums) << endl;
 }
