@@ -19,10 +19,10 @@ class solution{
 
 int main(){
 
-    int nums[] = {1,2,3,4,5};
+    vector<int> nums = {1,2,3,4,5};
 
     solution obj ;
 
-    cout<<"Array Sum:" <<obj.sumofarray(nums)<<endl;
+    cout<<"Array Sum:c" <<obj.sumofarray(nums)<<endl;
 }
 
