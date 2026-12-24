@@ -12,8 +12,13 @@ class arrays{
         for(int x : num){
             sum += x;
         }
-        
+        return sum;
        }
 
 
+};
+
+int main(){
+
+    vector<int> nums = 
 }
