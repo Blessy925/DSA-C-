@@ -25,9 +25,12 @@ class solution{
 
         for(int i = 0 ; i< num.size()-1 ; i++){
             for(int j = i + 1; j < num.size(); j++){
-                if(i < j)
+                if(i > j){
+                    return false;
+                }
             }
         }
+        return true;
     }
 }
 
