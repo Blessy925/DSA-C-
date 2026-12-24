@@ -11,7 +11,7 @@ class arrays{
 
             for(auto i : num){
                 if(i % 2 != 0){
-                    cout<<
+                    cout<< i;
                 }
             }
         }
