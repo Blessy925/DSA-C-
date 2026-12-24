@@ -11,9 +11,13 @@ class solution{
             b = rem;
 
         }
+        return a;
         
       }
-      return a;
+      long long lcm(int n1, int n2){
+        return 1LL * 
+      }
+      
 };
 
 int main(){
