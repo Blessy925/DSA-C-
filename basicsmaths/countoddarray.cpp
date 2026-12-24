@@ -25,7 +25,10 @@ int main(){
 
     cout<< "Given array:";
 
-    for(int)
+    for(auto j : nums){
+        cout << j;
+    }
+    cout<< endl;
 
     arrays obj;
 
