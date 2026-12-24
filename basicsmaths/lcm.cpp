@@ -15,12 +15,13 @@ class solution{
         
       }
       long long lcm(int n1, int n2){
-        return 1LL * 
+        return 1LL * (n1/gcd(n1,n2)) * n2;
       }
       
 };
 
 int main(){
+    int a = 
 
 }
 
