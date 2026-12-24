@@ -30,5 +30,5 @@ int main(){
 
     arrays obj;
 
-    cout<< obj.countodd()
+    cout<< "odd numbers count" <<obj.countodd(nums)
 }
