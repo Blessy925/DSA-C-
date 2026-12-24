@@ -27,7 +27,7 @@ int main(){
 
     arrays obj;
 
-    cout<< obj.
+    cout<< obj.countodd(nums) << endl;
 }
 
 
