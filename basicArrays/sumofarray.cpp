@@ -24,8 +24,8 @@ int main(){
 
     arrays obj;
 
-    for(int x  : nums){
-        cout<< nums[x];
+    for(int y  : nums){
+        cout<< nums[y];
     }
 
     cout<<"Array Sum:  " << obj.sumofarray(nums) << endl;
