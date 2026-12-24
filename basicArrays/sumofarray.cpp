@@ -23,6 +23,6 @@ int main(){
 
     solution obj ;
 
-    cout<<obj.sumofarray(vector<int>)
+    cout<<obj.sumofarray(vector<int>& nums)<<endl;
 }
 
