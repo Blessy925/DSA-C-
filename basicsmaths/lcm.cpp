@@ -6,6 +6,8 @@ class solution{
     public:
       
         long long gcd( int a , int b){
-            
+            while(b != 0){
+                int rem = a % b
+            }
         }
 }
