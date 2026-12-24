@@ -22,8 +22,11 @@ class solution{
 };
 
 int main(){
-    int n;
-    cin>> n;
+    int a = 14 ;
+    int b = 7;
 
-    
+    solution obj;
+
+    cout << obj.lcm(a,b)<<endl;
+
 }
