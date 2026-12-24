@@ -11,11 +11,10 @@ class solution{
             a = b;
             b = rem;
         }
+        return a;
        }
        
-
-
-         long long lcm(int n1 ,  int n2){
+       long long lcm(int n1 ,  int n2){
             return 1LL * (n1/gcd(n1,n2) * n2);
          }
 };
