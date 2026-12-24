@@ -5,6 +5,8 @@ using namespace std;
 class solution{
     public:
 
-        long long 
+        long long sumofarray(const vector<int>& num){
+            
+        }
 }
 
