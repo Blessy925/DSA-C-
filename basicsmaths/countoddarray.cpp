@@ -27,4 +27,8 @@ int main(){
     for(int x : nums){
         cout<< x;
     }
+
+    arrays obj;
+
+    cout<< obj.countodd()
 }
