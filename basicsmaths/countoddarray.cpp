@@ -2,3 +2,9 @@
 
 using namespace std;
 
+class arrays{
+    public:
+        
+        
+
+}
