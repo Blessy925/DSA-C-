@@ -24,5 +24,5 @@ int main(){
 
     array obj;
 
-    cout<<"Array Sum:" << 
+    cout<<"Array Sum:" << obj.sumofarray(nums) << endl;
 }
