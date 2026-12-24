@@ -10,7 +10,7 @@ class arrays{
             int countodd = 0;
 
             for(int i : num){
-                if(num % 2 != 0){
+                if(i % 2 != 0){
                     countodd++;
                 }
             }
@@ -25,8 +25,9 @@ int main(){
     cout<< "Given Array: ";
 
     for(int x : nums){
-        cout<< x;
+        cout<< x <<" ";
     }
+    
 
     arrays obj;
 
