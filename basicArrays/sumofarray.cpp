@@ -9,7 +9,16 @@ class solution{
 
             long long sum = 0;
 
-            for(int x : num)
+            for(int x : num){
+                sum += x;
+            }
+
+            return sum;
         }
+};
+
+int main(){
+
+    int nums{}
 }
 
