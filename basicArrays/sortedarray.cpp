@@ -21,7 +21,10 @@ class solution{
 
     public:
 
-    bool sorting(const vector<int>& num)
+    bool sorting(const vector<int>& num){
+
+        for(int i = )
+    }
 }
 
 int main(){
