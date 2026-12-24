@@ -24,9 +24,10 @@ int main(){
 
     arrays obj;
 
-    for(int y  : nums){
-        cout<< nums[y];
+    for(auto i : nums){
+        cout<< nums[i];
     }
+    cout<<endl;
 
     cout<<"Array Sum:  " << obj.sumofarray(nums) << endl;
 }
