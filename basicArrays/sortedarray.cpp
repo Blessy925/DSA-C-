@@ -17,6 +17,11 @@ class arrays{
         }
 };
 
+class solution{
+
+    p
+}
+
 int main(){
 
     vector<int> nums = {1,23,34,45,67,66};
