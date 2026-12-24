@@ -21,7 +21,11 @@ class solution{
 };
 
 int main(){
-    int a = 
+    int a = 4;
+    int b = 5;
+
+    solution obj;
+    cout<< obj.lcm()
 
 }
 
