@@ -30,9 +30,11 @@ class arrays{
             arr[p1] = arr[p2];
 
             arr[p2] = temp;
+
+            p1++;
+            p2--;
         }
-        p1++;
-        p2--;
+        
     }
 };
 
