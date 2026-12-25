@@ -6,7 +6,9 @@ class solution{
     public:
         
     void arrayreverse  (const vector<int>& nums){
-        
-        for(int i = )
+        int n = nums.size();
+        for(int i = n - 1; i <=0; --i {
+
+        }
     } 
 }
