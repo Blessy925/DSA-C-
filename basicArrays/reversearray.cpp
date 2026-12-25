@@ -21,5 +21,10 @@ int main(){
     for(auto x : num){
         cout<< x << " ";
     }
+    cout<< endl;
+
+    arrayreverse obj;
+
+    cout<< obj.
 
 }
