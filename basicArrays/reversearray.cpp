@@ -5,7 +5,7 @@ using namespace std;
 class solution{
     public:
         
-    void arrayreverse  (const vector<int>& nums){
+    void arrayreverse (const vector<int>& nums){
         int n = nums.size();
         for(int i = n - 1; i <= 0; --i) {
             cout<< i <<" ";
@@ -23,8 +23,8 @@ int main(){
     }
     cout<< endl;
 
-    arrayreverse obj;
+    solution obj;
 
-    cout<< obj.
+    cout<< obj.arrayreverse
 
 }
