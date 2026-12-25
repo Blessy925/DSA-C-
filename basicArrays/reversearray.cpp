@@ -57,6 +57,7 @@ int main(){
     for(int y : array){
         cout<< y <<" ";
     }
+    return 0;
 
 
 }
