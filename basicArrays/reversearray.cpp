@@ -4,5 +4,9 @@ using namespace std;
 
 class solution{
 
-    public
+    public:
+       
+        void reversearray(const vector<int>& nums){
+            
+        }
 }
