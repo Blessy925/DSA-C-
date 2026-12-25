@@ -5,5 +5,5 @@ using namespace std;
 class solution{
     public:
         
-       
+    void arrayreverse  (const vector<) 
 }
