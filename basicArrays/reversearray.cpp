@@ -24,7 +24,8 @@ int main(){
     cout<< endl;
 
     solution obj;
+    cout<<"R"
 
-    cout<< obj.arrayreverse(num)<< endl;
+    obj.arrayreverse(num);
 
 }
