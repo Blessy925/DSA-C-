@@ -8,7 +8,7 @@ class solution{
     void arrayreverse (const vector<int>& nums){
         int n = nums.size();
         for(int i = n - 1; i <= 0; --i) {
-            cout<< i <<" ";
+            cout<< nums[i] <<" ";
 
         }
     } 
