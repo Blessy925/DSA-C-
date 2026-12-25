@@ -18,7 +18,11 @@ class solution{
 class arrays{
     public:
 
-       v
+       void reverse(int arr[] , int n){
+
+        int p1 = 0;
+        int p2 = n -1
+       }
 }
 
 int main(){
