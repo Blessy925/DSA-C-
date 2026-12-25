@@ -24,7 +24,7 @@ int main(){
     cout<< endl;
 
     solution obj;
-    cout<<"R"
+    cout<<"Reversed Array:";
 
     obj.arrayreverse(num);
 
