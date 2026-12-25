@@ -51,6 +51,12 @@ int main(){
     arrays obj;
 
     cout<<"Reverse Array: ";
-    
+
     obj.reverse(array, n);
+
+    for(int y : array){
+        cout<<y <<" ";
+    }
+
+
 }
