@@ -16,5 +16,8 @@ class solution{
 
 int main(){
     vector<int> num = {3,-1,2,5};
-    
+
+    for(auto x : num){
+        cout<< 
+    }
 }
