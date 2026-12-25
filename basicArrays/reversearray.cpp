@@ -15,51 +15,50 @@ class solution{
         }
 };
 
-class arrays{
-    public:
+#include <bits/stdc++.h>
+using namespace std;
 
-       void reverse(int arr[] , int n){
+class arrays {
+public:
+    void reverse(int arr[], int n) {
 
         int p1 = 0;
-        int p2 = n -1;
+        int p2 = n - 1;
 
-        while(p1 < p2){
+        while (p1 < p2) {
 
             int temp = arr[p1];
-
             arr[p1] = arr[p2];
-
             arr[p2] = temp;
 
             p1++;
             p2--;
         }
-        
-        }
+    }
 };
 
-int main(){
+int main() {
 
-    int array[] = {1,2,3,4,5};
+    int array[] = {1, 2, 3, 4, 5};
     int n = 5;
 
-    cout<<"Given Array: ";
+    cout << "Given Array: ";
 
-    for(int x : array){
-        cout<< x <<" ";
+    for (int x : array) {
+        cout << x << " ";
     }
-    cout<< endl;
+
+    cout << endl;
 
     arrays obj;
 
-    cout<<"Reverse Array: ";
+    cout << "Reverse Array: ";
 
     obj.reverse(array, n);
 
-    for(int x : array){
-        cout<< x <<" ";
+    for (int y : array) {
+        cout << y << " ";
     }
+
     return 0;
-
-
 }
