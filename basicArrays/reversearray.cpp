@@ -31,8 +31,10 @@ class arrays{
 
             arr[p2] = temp;
         }
+        p1++;
+        p2--;
     }
-}
+};
 
 int main(){
 
@@ -45,7 +47,7 @@ int main(){
     }
     cout<< endl;
 
-    solution obj;
+    arrays obj;
 
     cout<<"Reverse Array: ";
 
