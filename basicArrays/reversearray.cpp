@@ -38,7 +38,7 @@ class arrays{
 
 int main(){
 
-    int array[] = { 1,2,3,4,5};
+    vector<int = { 1,2,3,4,5};
 
     cout<<"Given Array: ";
 
