@@ -55,7 +55,7 @@ int main(){
     obj.reverse(array, n);
 
     for(int y : array){
-        cout<<y <<" ";
+        cout<< y <<" ";
     }
 
 
