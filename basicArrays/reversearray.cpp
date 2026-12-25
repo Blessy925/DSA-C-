@@ -16,7 +16,7 @@ class solution{
 
 int main(){
     vector<int> num = {3,-1,2,5};
-    cout<<"Given Array";
+    cout<<"Given Array: ";
 
     for(auto x : num){
         cout<< x << " ";
