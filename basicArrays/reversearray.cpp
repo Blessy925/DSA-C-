@@ -38,7 +38,7 @@ class arrays{
 
 int main(){
 
-    int array[] = { 1,2,3,4,5};
+    int array[] = {1,2,3,4,5};
     int n = 5;
 
     cout<<"Given Array: ";
@@ -54,8 +54,8 @@ int main(){
 
     obj.reverse(array, n);
 
-    for(int y : array){
-        cout<< y <<" ";
+    for(int x : array){
+        cout<< x <<" ";
     }
     return 0;
 
