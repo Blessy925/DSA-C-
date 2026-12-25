@@ -16,7 +16,9 @@ class solution{
 };
 
 class arrays{
-    
+    public:
+
+       v
 }
 
 int main(){
