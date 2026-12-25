@@ -21,5 +21,12 @@ int main(){
 
     cout<<"Given Array: ";
 
-    for(int x : array)
+    for(int x : array){
+        cout<< x <<" ";
+    }
+    cout<< endl;
+
+    solution obj;
+
+    cout
 }
