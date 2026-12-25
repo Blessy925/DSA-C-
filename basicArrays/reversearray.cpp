@@ -7,6 +7,7 @@ class solution{
     public:
        
         void reversearray(const vector<int>& nums){
-            
+
+            for(int )
         }
 }
