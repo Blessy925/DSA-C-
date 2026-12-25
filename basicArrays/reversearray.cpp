@@ -7,7 +7,8 @@ class solution{
     public:
        
         void reversearray(const vector<int>& nums){
+            int n = nums.size();
 
-            for(int )
+            for(int i = n-1 ; i >= 0 ; i )
         }
 }
