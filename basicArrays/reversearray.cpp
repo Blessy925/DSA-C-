@@ -16,5 +16,6 @@ class solution{
 };
 
 int main(){
-    
+
+    vector<int> array = { 1,2,3,4,5}
 }
