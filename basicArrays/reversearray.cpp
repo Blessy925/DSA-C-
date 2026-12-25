@@ -38,7 +38,8 @@ class arrays{
 
 int main(){
 
-    vector<int = { 1,2,3,4,5};
+    vector<int> array = { 1,2,3,4,5};
+    int n = 5;
 
     cout<<"Given Array: ";
 
@@ -51,5 +52,5 @@ int main(){
 
     cout<<"Reverse Array: ";
 
-    obj.reverse(array[]);
+    obj.reverse(array, n);
 }
