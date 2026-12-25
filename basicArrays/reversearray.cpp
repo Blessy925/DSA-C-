@@ -28,5 +28,7 @@ int main(){
 
     solution obj;
 
-    cout
+    cout<<"Reverse Array: ";
+
+    obj.reversearray(array);
 }
