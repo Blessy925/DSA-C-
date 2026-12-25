@@ -25,6 +25,6 @@ int main(){
 
     solution obj;
 
-    cout<< obj.arrayreverse
+    cout<< obj.arrayreverse(num)<<endl;
 
 }
