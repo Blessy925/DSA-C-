@@ -20,7 +20,13 @@ class solution{
             int secondelement = 0;
 
             for(int i = 0; i< arr.size(); i++){
-                bool
+                bool alreadycounted = 0;
+
+                for(int j =0; j<i; j++){
+                    if(arr[j] == arr[i]){
+                        
+                    }
+                }
             }
 
         }
