@@ -42,7 +42,13 @@ class hashing{
 
         int highfrequency(const vector<int>& arr){
 
-            unordered_map <int,int> 
+            unordered_map <int,int> frequency;
+
+            int maxfrequency = 0;
+
+            int answer = arr[0];
+
+            for(int )
         }
 }
 
