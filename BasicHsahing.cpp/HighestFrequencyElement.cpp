@@ -7,7 +7,10 @@ class solution{
     public :
 
         int  highestfrequency(const vector<int>& arr){
-            
+
+            if(arr.empty()){
+                return -1;
+            }
 
             int answer = arr[0];
             int maxfrequency = 0;
@@ -31,6 +34,10 @@ class solution{
             return answer;
         } 
 };
+
+int main(){
+    
+}
 
 
 
