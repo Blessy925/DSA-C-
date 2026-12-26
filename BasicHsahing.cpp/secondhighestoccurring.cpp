@@ -16,7 +16,8 @@ class solution{
 
             int highest = 0;
             int second = 0;
-            int 
+            int largelement = 0;
+            int se
 
         }
 }
