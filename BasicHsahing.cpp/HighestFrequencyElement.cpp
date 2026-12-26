@@ -54,7 +54,7 @@ class hashing{
 
             }
 
-            if(currentfrequency > maxfrequency || currentfrequency == maxfrequency && value < answer){
+            if(currentfrequency > maxfrequency || currentfrequency == maxfrequency && arr[value] < answer){
 
                 maxfrequency = currentfrequency;
                 answer = value;
