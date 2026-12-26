@@ -11,7 +11,11 @@ class solution{
             int answer = arr[0];
             int maxfrequency = 0;
 
-            for
+            for(int i = 0; i <= arr.size() - 1; i++){
+                int currentfrequency = 0;
+
+                for(int j = )
+            }
         } 
 }
 
