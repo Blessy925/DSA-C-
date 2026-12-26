@@ -7,6 +7,10 @@ class solution{
      
         int secondlargest(vector<int> arr){
 
-            
+            if(arr.empty()){
+                return - 1;
+            }
+
+            bool 
         }
 }
