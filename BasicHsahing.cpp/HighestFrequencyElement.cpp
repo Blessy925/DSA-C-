@@ -6,6 +6,9 @@ class solution{
 
     public:
     
-        int highest
+        int highestfrequency(const vector<int>& arr){
+
+            if(arr.empty(){})
+        }
 }
 
