@@ -2,3 +2,10 @@
 
 using namespace std;
 
+class solution{
+
+    public :
+
+        int  highestfrequency(const ) 
+}
+
