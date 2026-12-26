@@ -49,7 +49,7 @@ int main(){
     solution obj;
 
 
-    cout<<"Highest Frequency Element: "obj.highestfrequency(nums);
+    cout<<"Highest Frequency Element: " << obj.highestfrequency(nums);
 }
 
 
