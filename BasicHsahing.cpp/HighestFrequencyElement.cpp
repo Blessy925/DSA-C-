@@ -16,7 +16,7 @@ class solution{
             int maxfrequency = 0;
 
             for(int i = 0 ; i < arr.size(); i++){
-                currentfrequency = 0;
+                int currentfrequency = 0;
 
                 for(int j = 0 ; j<arr.size(); j++){
                     if(arr[j] == arr[i]){
@@ -50,6 +50,6 @@ int main(){
 
     solution obj;
 
-    cout<<"Highest Frequency Element: " << obj
+    cout<<"Highest Frequency Element: " << obj.highestfrequency(nums);
 }
 
