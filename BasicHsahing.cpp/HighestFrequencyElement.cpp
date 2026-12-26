@@ -54,8 +54,8 @@ class hashing{
 
             }
 
-            if(currentfrequency > maxfrequency )
-        }
+            if(currentfrequency > maxfrequency || currentfrequency == maxfrequency && a)
+        } 
 }
 
 int main(){
