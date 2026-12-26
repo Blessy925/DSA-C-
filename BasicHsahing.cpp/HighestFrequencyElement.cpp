@@ -8,7 +8,11 @@ class solution{
     
         int highestfrequency(const vector<int>& arr){
 
-            if(arr.empty(){})
+            if(arr.empty()){
+                return -1 ;
+            }
+
+            int answer = arr[0]
         }
 }
 
