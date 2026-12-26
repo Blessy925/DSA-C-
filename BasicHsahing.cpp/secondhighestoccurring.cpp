@@ -57,7 +57,7 @@ class solution{
                     hassecond = true;
 
                     highest = currentfrequency;
-                    highest
+                    highestelement = currentelement;
                 }
             }
             
