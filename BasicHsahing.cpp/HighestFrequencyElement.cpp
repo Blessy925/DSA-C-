@@ -40,7 +40,10 @@ class hashing{
 
     public:
 
-        int highfrequency
+        int highfrequency(const vector<int>& arr){
+
+            unordered_map <int,int> 
+        }
 }
 
 int main(){
