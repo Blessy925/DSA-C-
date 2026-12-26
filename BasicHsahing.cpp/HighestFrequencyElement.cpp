@@ -36,6 +36,13 @@ class solution{
         }
 };
 
+class hashing{
+
+    public:
+
+    
+}
+
 int main(){
 
     vector<int> nums = { 1,4,4,5,5,1};
