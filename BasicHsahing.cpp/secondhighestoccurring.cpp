@@ -31,10 +31,13 @@ class solution{
 
                     }
                 }
+                if(alreadycounted){
+                    continue;
+                }
+
+                int 
             }
-            if(alreadycounted){
-                continue;
-            }
+            
 
         }
 }
