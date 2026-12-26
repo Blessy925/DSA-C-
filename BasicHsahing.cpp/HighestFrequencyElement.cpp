@@ -25,12 +25,18 @@ class solution{
 
                     if(currentfrequency > maxfrequency || currentfrequency == maxfrequency && arr[i] < answer){
 
-                        maxfrequency = currentfrequency
+                        maxfrequency = currentfrequency;
+                        answer = arr[i];
                     }
 
 
                 }
             }
+            return answer;
         }
+};
+
+int main(){
+    
 }
 
