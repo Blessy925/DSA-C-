@@ -14,7 +14,14 @@ class solution{
             for(int i = 0; i <= arr.size() - 1; i++){
                 int currentfrequency = 0;
 
-                for(int j = i+1; j < arr.size(); j++)
+                for(int j = i+1; j < arr.size(); j++){
+
+                    if(arr[j] == arr[i]){
+                        currentfrequency ++;
+                    }
+
+                    
+                }
             }
         } 
 }
