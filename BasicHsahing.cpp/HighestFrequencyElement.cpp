@@ -8,7 +8,10 @@ class solution{
 
         int  highestfrequency(const vector<int>& arr){
 
-            int am
+            int answer = arr[0];
+            int maxfrequency = 0;
+
+            for
         } 
 }
 
