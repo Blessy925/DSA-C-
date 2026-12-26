@@ -48,7 +48,7 @@ int main(){
 
     solution obj;
 
-    
+    cout<<obj.highestfrequency(nums)
 }
 
 
