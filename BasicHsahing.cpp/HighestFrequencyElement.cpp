@@ -40,7 +40,7 @@ class hashing{
 
     public:
 
-    
+        int highfrequency
 }
 
 int main(){
