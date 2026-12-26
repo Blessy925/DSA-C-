@@ -23,6 +23,8 @@ class solution{
                         currentfrequency++;
                     }
 
+                    if(currentfrequency > maxfrequency || )
+
 
                 }
             }
