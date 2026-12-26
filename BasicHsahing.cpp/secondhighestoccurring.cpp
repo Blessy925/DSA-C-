@@ -14,6 +14,9 @@ class solution{
             bool hashighest = false;
             bool hassecond = false;
 
+            int highest = 0;
+            int second = 0;
             int 
+
         }
 }
