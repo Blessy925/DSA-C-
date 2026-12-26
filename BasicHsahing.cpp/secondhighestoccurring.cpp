@@ -32,7 +32,9 @@ class solution{
                     }
                 }
             }
-            if(found)
+            if(alreadycounted){
+                continue;
+            }
 
         }
 }
