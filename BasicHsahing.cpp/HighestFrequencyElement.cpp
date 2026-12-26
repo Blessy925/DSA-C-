@@ -7,14 +7,15 @@ class solution{
     public :
 
         int  highestfrequency(const vector<int>& arr){
+            
 
             int answer = arr[0];
             int maxfrequency = 0;
 
-            for(int i = 0; i <= arr.size() - 1; i++){
+            for(int i = 0; i <= arr.size(); i++){
                 int currentfrequency = 0;
 
-                for(int j = i+1; j < arr.size(); j++){
+                for(int j = 0; j < arr.size(); j++){
 
                     if(arr[j] == arr[i]){
                         currentfrequency ++;
@@ -29,5 +30,7 @@ class solution{
             }
             return answer;
         } 
-}
+};
+
+
 
