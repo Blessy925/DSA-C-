@@ -48,6 +48,8 @@ int main(){
 
     cout<< endl;
 
-    
+    solution obj;
+
+    cout<<"Highest Frequency Element: " << obj
 }
 
