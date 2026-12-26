@@ -11,6 +11,9 @@ class solution{
                 return - 1;
             }
 
-            bool 
+            bool hashighest = false;
+            bool hassecond = false;
+
+            int 
         }
 }
