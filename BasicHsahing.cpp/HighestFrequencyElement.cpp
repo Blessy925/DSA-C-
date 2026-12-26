@@ -36,7 +36,8 @@ class solution{
 };
 
 int main(){
-    
+
+    vector<int> nums = 
 }
 
 
