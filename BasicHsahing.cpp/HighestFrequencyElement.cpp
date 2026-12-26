@@ -12,7 +12,10 @@ class solution{
                 return -1 ;
             }
 
-            int answer = arr[0]
+            int answer = arr[0];
+            int maxfrequency = 0;
+
+            for(int i =0 ; i < arr.size())
         }
 }
 
