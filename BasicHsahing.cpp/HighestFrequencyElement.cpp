@@ -59,8 +59,9 @@ class hashing{
                 maxfrequency = currentfrequency;
                 answer = value;
             }
-        } 
-}
+        }
+        return answer; 
+};
 
 int main(){
 
@@ -76,6 +77,6 @@ int main(){
 
     solution obj;
 
-    cout<<"Highest Frequency Element: " << obj.highestfrequency(nums);
+    cout<<"Highest Frequency Element: " << obj.highfrequency(nums);
 }
 
