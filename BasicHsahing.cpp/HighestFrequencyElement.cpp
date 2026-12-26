@@ -75,7 +75,7 @@ int main(){
 
     cout<< endl;
 
-    solution obj;
+    hashing obj;
 
     cout<<"Highest Frequency Element: " << obj.highfrequency(nums);
 }
