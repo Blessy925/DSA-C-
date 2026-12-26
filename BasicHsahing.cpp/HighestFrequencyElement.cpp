@@ -40,6 +40,14 @@ int main(){
 
     vector<int> nums = { 1,4,4,5,5,1};
 
-    cout<<"Given Array: "
+    cout<<"Given Array: ";
+
+    for(int x : nums){
+        cout<< x <<" ";
+    }
+
+    cout<< endl;
+
+    
 }
 
