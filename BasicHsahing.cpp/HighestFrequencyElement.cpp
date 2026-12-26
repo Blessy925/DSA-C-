@@ -50,8 +50,11 @@ class hashing{
 
             for(int value : arr){
 
-                int currentfrequency = ++frequency
+                int currentfrequency = ++frequency[value];
+
             }
+
+            if(currentfrequency > maxfrequency )
         }
 }
 
