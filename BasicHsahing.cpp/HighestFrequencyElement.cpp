@@ -52,7 +52,11 @@ class hashing{
 
                 int currentfrequency = ++frequency[value];
 
-                
+                if(currentfrequency > maxfrequency || currentfrequency == maxfrequency && value < answer){
+
+                    maxfrequency = currentfrequency;
+                    answer = value;
+                }
 
             }
 
