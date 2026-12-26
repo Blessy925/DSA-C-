@@ -35,7 +35,11 @@ class solution{
                     continue;
                 }
 
-                int 
+                int currentfrequency = 0;
+
+                for(int j =0; j< arr.size(); j++){
+                    
+                }
             }
             
 
