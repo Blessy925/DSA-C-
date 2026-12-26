@@ -53,7 +53,8 @@ class solution{
                 }
                 else if(currentfrequency > highest){
                     second = highest;
-                    
+                    firstelement = currentelement;
+                    hashighest = true;
 
                 }
             }
