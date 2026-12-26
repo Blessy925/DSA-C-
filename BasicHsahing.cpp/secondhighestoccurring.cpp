@@ -39,10 +39,12 @@ class solution{
 
                 for(int j =0; j< arr.size(); j++){
                     if(arr[j] == arr[i]){
-                        
+                        currentfrequency++;
 
                     }
                 }
+
+                int currentfrequency
             }
             
 
