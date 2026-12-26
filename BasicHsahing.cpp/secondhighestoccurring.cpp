@@ -19,7 +19,9 @@ class solution{
             int firstelement = 0;
             int secondelement = 0;
 
-            
+            for(int i = 0; i< arr.size(); i++){
+                bool
+            }
 
         }
 }
