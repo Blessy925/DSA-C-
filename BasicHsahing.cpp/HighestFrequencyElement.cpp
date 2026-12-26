@@ -56,7 +56,8 @@ class hashing{
 
             if(currentfrequency > maxfrequency || currentfrequency == maxfrequency && value < answer){
 
-                maxfrequency = currentfreque
+                maxfrequency = currentfrequency;
+                answer = value;
             }
         } 
 }
