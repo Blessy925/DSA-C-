@@ -20,7 +20,7 @@ class solution{
                         currentfrequency ++;
                     }
 
-                    if(currentfrequency > maxfrequency || currentfrequency)
+                    if(currentfrequency > maxfrequency || currentfrequency == maxfrequency && arr[i] < )
                 }
             }
         } 
