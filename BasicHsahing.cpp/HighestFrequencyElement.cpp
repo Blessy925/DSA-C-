@@ -6,6 +6,9 @@ class solution{
 
     public :
 
-        int  highestfrequency(const ) 
+        int  highestfrequency(const vector<int>& arr){
+
+            int am
+        } 
 }
 
