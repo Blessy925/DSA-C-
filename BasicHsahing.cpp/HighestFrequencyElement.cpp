@@ -37,6 +37,9 @@ class solution{
 };
 
 int main(){
-    
+
+    vector<int> nums = { 1,4,4,5,5,1};
+
+    cout<<"Given Array: "
 }
 
