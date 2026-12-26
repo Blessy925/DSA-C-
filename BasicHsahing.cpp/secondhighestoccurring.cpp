@@ -44,7 +44,9 @@ class solution{
                     }
                 }
 
-                int currentfrequency
+                int currentelement;
+
+                if(!)
             }
             
 
