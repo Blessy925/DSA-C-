@@ -26,10 +26,13 @@ class solution{
 
                     if(arr[j] == arr[i]){
 
-                        alreadycounted
+                        alreadycounted = true;
+                        break;
+
                     }
                 }
             }
+            if(found)
 
         }
 }
