@@ -19,7 +19,11 @@ class solution{
             int firstelement = 0;
             int secondelement = 0;
 
-            for()
+            for(int i = 0; i< arr.size(); i++){
+                bool alreadycounted = 0;
+
+                for(int j = 0; j<)
+            }
 
         }
 }
