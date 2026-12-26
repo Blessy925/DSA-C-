@@ -48,7 +48,10 @@ class hashing{
 
             int answer = arr[0];
 
-            for(int )
+            for(int value : arr){
+
+                int currentfrequency = ++frequency
+            }
         }
 }
 
