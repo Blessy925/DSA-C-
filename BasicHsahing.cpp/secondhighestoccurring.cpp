@@ -46,7 +46,10 @@ class solution{
 
                 int currentelement;
 
-                if(!)
+                if(!hashighest){
+                    highest = currentfrequency;
+                    
+                }
             }
             
 
