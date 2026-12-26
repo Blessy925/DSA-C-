@@ -59,8 +59,10 @@ class hashing{
                 maxfrequency = currentfrequency;
                 answer = value;
             }
+            return answer; 
+
         }
-        return answer; 
+        
 };
 
 int main(){
