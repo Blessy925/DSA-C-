@@ -32,7 +32,7 @@ class solution{
             }
 
             maxfreq = max(maxfreq , freq);
-            minfreq = min(minfreq)
+            minfreq = min(minfreq, freq);
         }
 
        }
