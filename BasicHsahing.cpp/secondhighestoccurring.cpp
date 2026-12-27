@@ -30,7 +30,13 @@ class solution{
                         break;
                     }
                 }
-                if()
+                if(alreadycounted){
+                    continue;
+                }
+
+                int currentfrequency = 0;
+
+                for(int j =0)
             }
         }
 }
