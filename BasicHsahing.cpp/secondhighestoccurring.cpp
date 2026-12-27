@@ -83,7 +83,10 @@ class Solution{
 class hashing{
     public:
 
-      int secondoccurringelement()
+      int secondoccurringelement(vector<int> arr){
+
+        
+      }
 }
 int main() {
 
