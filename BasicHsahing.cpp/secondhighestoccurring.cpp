@@ -54,7 +54,9 @@ class solution{
                     hassecond = true;
                 }
 
-                else if(currentfrequency)
+                else if(currentfrequency == highestfrequency){
+                    if(currentelement < highest)
+                }
             }
         }
 }
