@@ -74,10 +74,11 @@ class solution{
                 }
             }
             if(!hassecond){
-                
+                return -1;
             }
+            return secondelement;
         }
-}
+};
 
 int main() {
 
