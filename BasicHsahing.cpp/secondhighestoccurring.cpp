@@ -26,9 +26,11 @@ class solution{
 
                 for(int j = 0; j<i;j++){
                     if(arr[j] == arr[i]){
-                        
+                        alreadycounted = true;
+                        break;
                     }
                 }
+                if()
             }
         }
 }
