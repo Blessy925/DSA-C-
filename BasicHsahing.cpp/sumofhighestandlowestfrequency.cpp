@@ -30,6 +30,9 @@ class solution{
                     visited = true;
                 }
             }
+
+            maxfreq = max(maxfreq , freq);
+            minfreq = min(minfreq)
         }
 
        }
