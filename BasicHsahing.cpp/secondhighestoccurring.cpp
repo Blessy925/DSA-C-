@@ -2,7 +2,12 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-cal
+class solution{
+
+    public:
+
+        int secondHighestOccurringElement(vector<int)
+}
 
 int main() {
 
