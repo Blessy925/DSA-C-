@@ -10,7 +10,11 @@ class solution{
         int n = arr.size();
         int maxfreq = 0;
         int minfreq = n;
-        vector<bool> visited()
+        vector<bool> visited(n,false);
+
+        for(int i = 0; i< n; i++){
+            
+        }
 
        }
 }
