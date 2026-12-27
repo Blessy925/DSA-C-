@@ -65,7 +65,9 @@ class solution{
 
                 }
                 else{
-                    if(!hassecond || currentfrequency > secondfrequency || currentfrequency == secondfrequency && )
+                    if(!hassecond || currentfrequency > secondfrequency || currentfrequency == secondfrequency && currentelement < secondelement){
+                        
+                    }
 
                 }
             }
