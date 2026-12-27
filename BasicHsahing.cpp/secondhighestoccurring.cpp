@@ -59,6 +59,7 @@ class solution{
 
                 else if(currentfrequency == highestfrequency){
                     if(currentelement < highestelement){
+                        highestelement = cu
 
                     }
                 }
