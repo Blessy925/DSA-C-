@@ -115,7 +115,7 @@ class hashing{
                 hassecond = true;
 
                 highestfrequency = currentfrequency;
-                highestelelment = currentelement;
+                highestelement = currentelement;
             }
             else if(currentfrequency == highestfrequency){
                 if(currentelement < highestelement){
@@ -137,7 +137,7 @@ class hashing{
         return secondelement;
 
       }
-}
+};
 int main() {
 
     vector<int> arr = {1, 1, 2, 2, 2, 3, 3, 3, 4};
