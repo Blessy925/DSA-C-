@@ -107,9 +107,9 @@ class hashing{
             if(!hashighest){
                 highestfrequency = currentfrequency;
                 highestelement = currentelement;
-                
-
+                hashighest = true;
             }
+            else if{}
         }
 
       }
