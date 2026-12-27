@@ -88,8 +88,13 @@ class hashing{
         unordered_map <int,int> frequency;
 
         for(int value : arr){
-            frequency[value]
+            frequency[value]++;
         }
+
+        bool hashighest = false;
+        bool hassecond = false;
+
+        int highest
       }
 }
 int main() {
