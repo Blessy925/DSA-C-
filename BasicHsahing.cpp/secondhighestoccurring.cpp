@@ -123,7 +123,7 @@ class hashing{
                 }
             }
             else{
-                if(!hassecond || currentfrequency > secondfrequency || curre)
+                if(!hassecond || currentfrequency > secondfrequency || currentfrequency == secondfrequency && )
             }
         }
 
