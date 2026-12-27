@@ -99,7 +99,10 @@ class hashing{
 
         int secondfrequency = 0;
         int secondelement = 0;
-        
+
+        for(auto entry : frequency){
+            highestelement = entry.first
+        }
 
       }
 }
