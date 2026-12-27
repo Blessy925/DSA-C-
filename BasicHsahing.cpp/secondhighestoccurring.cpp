@@ -98,7 +98,7 @@ class hashing{
         int highestelement = 0;
 
         int secondfrequency = 0;
-        
+        int secondfrequency
       }
 }
 int main() {
