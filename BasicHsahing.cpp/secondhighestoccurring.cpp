@@ -102,7 +102,11 @@ class hashing{
 
         for(auto entry : frequency){
             int currentelement = entry.first;
-            int currentfrequency = entry.second
+            int currentfrequency = entry.second;
+
+            if(!hashighest){
+                
+            }
         }
 
       }
