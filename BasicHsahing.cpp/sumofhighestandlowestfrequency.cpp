@@ -7,14 +7,11 @@ class solution{
 
        int sumoflowestandhighest(vector<int>& arr){
 
-        if(arr.empty()){
-            return -1;
-        }
 
         int n = arr.size();
         int maxfreq = 0;
         int minfreq = n;
-        vector<bool> visited(n,false);
+        vector<bool> visited(n, false);
 
         for(int i = 0; i< n; i++){
 
@@ -23,11 +20,11 @@ class solution{
 
             }
 
-            int freq ;
+            int freq  = 0;
             for(int j = i; j < n ; j++){
                 if(arr[j] == arr[i]){
                     freq++;
-                    visited = true;
+                    visited[j] = true;
                 }
             }
 
@@ -41,7 +38,13 @@ class solution{
 
 int main(){
 
-    
+    vector<int> arr = {1,1,1,2,2,2,3};
+
+    solution obj;
+
+    cout<<obj.sumoflowestandhighest(arr)<<endl;
+
+
 }
 
 
