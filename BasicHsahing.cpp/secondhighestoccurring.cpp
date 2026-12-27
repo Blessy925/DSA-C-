@@ -144,7 +144,7 @@ int main() {
 
     hashing solution;
 
-    int answer = solution.secondHighestOccurringElement(arr);
+    int answer = solution.secondoccurringelement(arr);
 
     cout << answer << "\n";
 
