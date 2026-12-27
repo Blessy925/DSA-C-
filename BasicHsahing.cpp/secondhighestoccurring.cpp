@@ -11,7 +11,11 @@ class solution{
             if(arr.empty()){
                 return -1;
             }
-            
+
+            bool hashighest = false;
+            bool hassecond = false;
+
+            int highest
         }
 }
 
