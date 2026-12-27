@@ -19,8 +19,12 @@ class solution{
         for(int i = 0; i< n; i++){
 
             if(visited[i]){
-                
+                continue;
+
             }
+
+            int freq ;
+            for(int j =i; )
         }
 
        }
