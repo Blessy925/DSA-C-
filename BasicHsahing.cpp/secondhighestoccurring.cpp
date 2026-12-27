@@ -24,7 +24,11 @@ class solution{
             for(int i = 0; i< arr.size(); i++){
                 bool alreadycounted = false;
 
-                for(int j =0)
+                for(int j = 0; j<i;j++){
+                    if(arr[j] == arr[i]){
+                        
+                    }
+                }
             }
         }
 }
