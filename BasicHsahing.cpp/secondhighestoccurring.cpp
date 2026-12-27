@@ -87,7 +87,9 @@ class hashing{
 
         unordered_map <int,int> frequency;
 
-        for()
+        for(int value : arr){
+            frequency[value]
+        }
       }
 }
 int main() {
