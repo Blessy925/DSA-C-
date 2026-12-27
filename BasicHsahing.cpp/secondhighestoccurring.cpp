@@ -125,9 +125,14 @@ class hashing{
             else{
                 if(!hassecond || currentfrequency > secondfrequency || currentfrequency == secondfrequency && currentelement < secondelement){
                     secondfrequency = currentfrequency;
-                    
+                    secondelement = currentelement;
+                    hassecond = true;
                 }
             }
+        }
+
+        if(!hassecond){
+            
         }
 
       }
