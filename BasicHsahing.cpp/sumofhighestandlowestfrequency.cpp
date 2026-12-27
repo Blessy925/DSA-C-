@@ -17,7 +17,8 @@ class solution{
         vector<bool> visited(n,false);
 
         for(int i = 0; i< n; i++){
-            
+
+            if(visited[i])
         }
 
        }
