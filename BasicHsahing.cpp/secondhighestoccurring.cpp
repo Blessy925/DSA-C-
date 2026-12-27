@@ -111,6 +111,9 @@ class hashing{
             }
             else if(currentfrequency > highestfrequency){
                 secondfrequency = highestfrequency;
+                secondelement  = highestelement;
+                hassecond = true;
+
                 
             }
         }
