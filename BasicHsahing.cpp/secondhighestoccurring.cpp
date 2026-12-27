@@ -68,7 +68,7 @@ class solution{
                     if(!hassecond || currentfrequency > secondfrequency || currentfrequency == secondfrequency && currentelement < secondelement){
                         secondFrequency = currentFrequency;
                         secondElement = currentElement;
-                    hasSecond = true;
+                        hasSecond = true;
                     }
 
                 }
