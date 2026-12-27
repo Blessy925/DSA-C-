@@ -109,7 +109,10 @@ class hashing{
                 highestelement = currentelement;
                 hashighest = true;
             }
-            else if(currentfrequency <>> highestfreq)
+            else if(currentfrequency > highestfrequency){
+                secondfrequency = highestfrequency;
+                
+            }
         }
 
       }
