@@ -105,8 +105,10 @@ class hashing{
             int currentfrequency = entry.second;
 
             if(!hashighest){
-                hoghestfrequency = currentfrequency;
+                highestfrequency = currentfrequency;
+                highestelement = currentelement;
                 
+
             }
         }
 
