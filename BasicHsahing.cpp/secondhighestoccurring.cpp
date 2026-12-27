@@ -55,7 +55,9 @@ class solution{
                 }
 
                 else if(currentfrequency == highestfrequency){
-                    if(currentelement < highest)
+                    if(currentelement < highestelement){
+                        
+                    }
                 }
             }
         }
