@@ -8,7 +8,9 @@ class solution{
        int sumoflowestandhighest(vector<int>& arr){
 
         int n = arr.size();
-        int maxfreq = 
+        int maxfreq = 0;
+        int minfreq = n;
+        vector<bool> visited()
 
        }
 }
