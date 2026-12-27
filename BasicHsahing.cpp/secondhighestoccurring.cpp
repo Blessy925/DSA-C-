@@ -52,11 +52,14 @@ class solution{
                     secondfrequency = highestfrequency;
                     secondelement = highestelement;
                     hassecond = true;
+
+                    highestfrequency = currentfrequency;
+                    highestelement = currentelement;
                 }
 
                 else if(currentfrequency == highestfrequency){
                     if(currentelement < highestelement){
-                        
+
                     }
                 }
             }
