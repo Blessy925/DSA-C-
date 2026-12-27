@@ -34,8 +34,14 @@ class solution{
             maxfreq = max(maxfreq , freq);
             minfreq = min(minfreq, freq);
         }
+        return maxfreq + minfreq;
 
        }
+};
+
+int main(){
+
+    
 }
 
 
