@@ -123,7 +123,10 @@ class hashing{
                 }
             }
             else{
-                if(!hassecond || currentfrequency > secondfrequency || currentfrequency == secondfrequency && )
+                if(!hassecond || currentfrequency > secondfrequency || currentfrequency == secondfrequency && currentelement < secondelement){
+                    secondfrequency = currentfrequency;
+                    
+                }
             }
         }
 
