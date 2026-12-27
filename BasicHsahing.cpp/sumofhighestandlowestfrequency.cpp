@@ -7,6 +7,10 @@ class solution{
 
        int sumoflowestandhighest(vector<int>& arr){
 
+        if(arr.empty()){
+            return -1;
+        }
+
         int n = arr.size();
         int maxfreq = 0;
         int minfreq = n;
