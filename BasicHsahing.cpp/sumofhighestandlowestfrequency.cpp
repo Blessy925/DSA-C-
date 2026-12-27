@@ -24,7 +24,11 @@ class solution{
             }
 
             int freq ;
-            for(int j =i; )
+            for(int j = i; j < n ; j++){
+                if(arr[j] == arr[i]{
+                    
+                })
+            }
         }
 
        }
