@@ -82,7 +82,7 @@ class Solution{
 
 int main() {
 
-    vector<int> arr = {1, 1, 2, 2, 2, 3, 3, 4};
+    vector<int> arr = {1, 1, 2, 2, 2, 3, 3, 3, 4};
 
     Solution solution;
 
