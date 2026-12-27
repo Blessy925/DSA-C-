@@ -43,7 +43,10 @@ class solution{
                 }
                 int currentelement = arr[i];
 
-                if(!)
+                if(!hashighest){
+                    highestfrequency = currentfrequency;
+                    
+                }
             }
         }
 }
