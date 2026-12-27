@@ -80,6 +80,11 @@ class Solution{
         }
 };
 
+class hashing{
+    public:
+
+      int secondoccurringelement()
+}
 int main() {
 
     vector<int> arr = {1, 1, 2, 2, 2, 3, 3, 3, 4};
