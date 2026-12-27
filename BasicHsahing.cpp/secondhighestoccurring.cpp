@@ -45,6 +45,10 @@ class solution{
 
                 if(!hashighest){
                     highestfrequency = currentfrequency;
+                    highestelement = currentelement;
+                    hashighest = true;
+                }
+                else if(currentfrequency > highestfrequency){
                     
                 }
             }
