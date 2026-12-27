@@ -19,7 +19,9 @@ class solution{
             int highestelement = 0;
 
             int secondfrequency = 0;
-            
+            int secondelement = 0;
+
+            for(int i = 0; i< arr.size())
         }
 }
 
