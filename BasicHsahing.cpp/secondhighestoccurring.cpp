@@ -43,7 +43,7 @@ class solution{
                 }
                 int currentelement = arr[i];
 
-                
+                if(!)
             }
         }
 }
