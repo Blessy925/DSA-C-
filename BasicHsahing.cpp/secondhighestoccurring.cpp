@@ -15,7 +15,11 @@ class solution{
             bool hashighest = false;
             bool hassecond = false;
 
-            int highest
+            int highestfrequency = 0;
+            int highestelement = 0;
+
+            int secondfrequency = 0;
+            
         }
 }
 
