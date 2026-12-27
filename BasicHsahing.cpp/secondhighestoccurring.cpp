@@ -123,7 +123,7 @@ class hashing{
                 }
             }
             else{
-                if()
+                if(!hassecond || )
             }
         }
 
