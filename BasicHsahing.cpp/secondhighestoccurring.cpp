@@ -101,7 +101,8 @@ class hashing{
         int secondelement = 0;
 
         for(auto entry : frequency){
-            highestelement = entry.first
+            int currentelement = entry.first;
+            int currentfrequency = entry.second
         }
 
       }
