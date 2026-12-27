@@ -85,6 +85,7 @@ class hashing{
 
       int secondoccurringelement(vector<int> arr){
 
+        unordered_map <int,int> frequency;
         
       }
 }
