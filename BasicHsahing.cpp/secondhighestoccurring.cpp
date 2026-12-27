@@ -118,7 +118,9 @@ class hashing{
                 highestelelment = currentelement;
             }
             else if(currentfrequency == highestfrequency){
-                if(currentelement < highestelement)
+                if(currentelement < highestelement){
+                    
+                }
             }
         }
 
