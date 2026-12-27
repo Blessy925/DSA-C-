@@ -114,8 +114,10 @@ class hashing{
                 secondelement  = highestelement;
                 hassecond = true;
 
-                
+                highestfrequency = currentfrequency;
+                highestelelment = currentelement;
             }
+            else if()
         }
 
       }
