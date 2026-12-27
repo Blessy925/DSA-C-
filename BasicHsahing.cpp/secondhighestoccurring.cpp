@@ -6,7 +6,13 @@ class solution{
 
     public:
 
-        int secondHighestOccurringElement(vector<int)
+        int secondHighestOccurringElement(vector<int> arr){
+
+            if(arr.empty()){
+                return -1;
+            }
+            
+        }
 }
 
 int main() {
