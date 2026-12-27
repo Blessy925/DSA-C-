@@ -132,8 +132,9 @@ class hashing{
         }
 
         if(!hassecond){
-            
+            return -1;
         }
+        return secondelement;
 
       }
 }
@@ -141,7 +142,7 @@ int main() {
 
     vector<int> arr = {1, 1, 2, 2, 2, 3, 3, 3, 4};
 
-    Solution solution;
+    hashing solution;
 
     int answer = solution.secondHighestOccurringElement(arr);
 
