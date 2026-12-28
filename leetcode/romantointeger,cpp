@@ -8,7 +8,7 @@ class solution{
 
         int romantointeger(string s){
 
-            unordered_map <int, char> mp = {
+            unordered_map <char, int> mp = {
                 {'I',1},
                 {'X',5},
                 {'X',10},
