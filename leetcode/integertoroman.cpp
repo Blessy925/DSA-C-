@@ -12,11 +12,12 @@ class solution{
 
             string symbols = {"M", "CM", "D", "CD", "C", "XC","L", "XL", "X", "IX", "V", "IV", "I"};
 
+            string result = ""; 
+
             for(int i = 0; i < values[i]; i++){
 
-                while(num >= values[i]){
+                while(num >= values[i])
 
-                    
                 }
             }
 
