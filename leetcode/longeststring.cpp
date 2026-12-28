@@ -2,5 +2,8 @@
 
 using namespace std;
 
-int longestsubstring(vector<char>& )
+int longestsubstring(string s){
+
+
+}
 
