@@ -8,6 +8,7 @@ class solution{
     public:
 
         int twosum(vector<int>& nums){
-            
+
+            unordered_map
         }
 }
