@@ -22,8 +22,12 @@ class solution{
 
                 }
             }
-            return 
+            return result;
 
         }
+};
+
+int main(){
+    
 }
 
