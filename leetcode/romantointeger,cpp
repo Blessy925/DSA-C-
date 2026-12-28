@@ -11,6 +11,8 @@ class solution{
             unordered_map <int, char> mp = {
                 {'I',1},
                 {'X',5},
+                {'X',10},
+                {'',100}
             }
         }
 }
