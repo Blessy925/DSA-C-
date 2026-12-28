@@ -21,6 +21,12 @@ class solution{
 
             mp[nums[i]] = i;
         }
-        
+        return {};
        }
+};
+
+int main(){
+
+    vector<int> arr = { 2, 7 ,8 9, 11};
+    
 }
