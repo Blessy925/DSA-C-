@@ -7,10 +7,16 @@ using namespace std;
 class solution{
     public:
 
-        int twosum(vector<int>& nums){
+        int twosum(vector<int>& nums , int target){
 
             unordered_map<int,int> mp;
 
-            for(int i =0; i<nums.size(); i++)
+            for(int i = 0; i<nums.size(); i++){
+
+                int needed = target - nums[i];
+
+                if(mp.find(needed))
+
+            }
         }
 }
