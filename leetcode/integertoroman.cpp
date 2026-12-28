@@ -17,10 +17,12 @@ class solution{
             for(int i = 0; i < values[i]; i++){
 
                 while(num >= values[i]){
-                    result += 
+                    result += symbols[i];
+                    num -= values[i];
 
                 }
             }
+            return 
 
         }
 }
