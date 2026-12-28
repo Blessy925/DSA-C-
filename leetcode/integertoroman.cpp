@@ -28,6 +28,9 @@ class solution{
 };
 
 int main(){
-    
+    int num = 1994;
+    solution obj;
+
+    cout<< obj.
 }
 
