@@ -4,4 +4,8 @@
 using namespace std;
 
 
-class solution
+class solution{
+    public:
+
+        int twosum(vector<int>)
+}
