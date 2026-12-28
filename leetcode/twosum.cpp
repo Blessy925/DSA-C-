@@ -27,6 +27,11 @@ class solution{
 
 int main(){
 
-    vector<int> arr = { 2, 7 ,8 9, 11};
-    
+    vector<int> arr = { 2, 7 ,8, 9, 11};
+    int target = 17;
+
+    solution obj;
+
+    vector<int 
+
 }
