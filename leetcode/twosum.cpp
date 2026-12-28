@@ -1,40 +1,39 @@
 
-#include <bits/stdc++.h>
+#include<bits/stdc++.h>
+
 using namespace std;
 
-class Solution {
-public:
-    vector<int> twosum(vector<int>& nums, int target) {
 
-        unordered_map<int, int> mp;
+class solution{
+    public:
 
-        for (int i = 0; i < nums.size(); i++) {
+        int twosum(vector<int>& nums , int target){
 
-            int needed = target - nums[i];
+            unordered_map<int,int> mp;
 
-            if (mp.find(needed) != mp.end()) {
-                return {mp[needed], i};
+            for(int i = 0; i<nums.size(); i++){
+
+                int needed = target - nums[i];
+
+                if(mp.find(needed) != mp.end()){
+
+                    return {mp[needed] , i};
+                }
+
+                mp[nums[i]] = i;
+
             }
-
-            mp[nums[i]] = i;
+            return{};
         }
+}
 
-        return {};
-    }
-};
+int main(){
 
-int main() {
+    vector<int> arr = {1,2,3,3,4,5};
 
-    Solution obj;
+    int target = 6;
 
-    vector<int> nums = {2, 7, 11, 15};
-    int target = 9;
+    solution obj;
 
-    vector<int> result = obj.twosum(nums, target);
-
-    for (int index : result) {
-        cout << index << " ";
-    }
-
-    return 0;
+    cout<< obj.twosum(arr , target);
 }
