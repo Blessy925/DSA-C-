@@ -14,7 +14,7 @@ class solution {
         string letters = mp[digits[index]];
 
         for(int i =0 ; i < letters.size(); i++){
-            
+            current.push
         }
      }   
 }
