@@ -27,8 +27,14 @@ class solution{
 
                 }
                 else{
-                    
+                    result += mp[s[i]];
                 }
             }
+            return result;
         }
+};
+
+int main(){
+
+    
 }
