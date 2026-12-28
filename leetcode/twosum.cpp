@@ -10,7 +10,7 @@ class solution{
 
         unordered_map <int,int> mp;
 
-        for(int i =0; i< nums.size() ; i++){
+        for(int i = 0; i< nums.size() ; i++){
 
             int needed = target - nums[i];
 
