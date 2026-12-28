@@ -34,6 +34,8 @@ int main(){
 
     vector<int> result = obj.twosum(arr , target);
 
-    for(int result)
+    for(int value : result){
+        cout << value <<" ";
+    }
 
 }
