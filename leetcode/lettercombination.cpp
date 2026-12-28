@@ -9,8 +9,9 @@ class solution {
      void solve(int index, string digits, unordered_map<char, string>& mp, string current , vector<string>& result){
         if(index == digits.size()){
             result.push_back(current);
-            
+            return ;
         }
+        string letters = mp[digits]
      }   
 }
 
