@@ -25,7 +25,7 @@ class solution{
             }
             return{};
         }
-}
+};
 
 int main(){
 
