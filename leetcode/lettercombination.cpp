@@ -6,6 +6,6 @@ class solution {
 
     public:
 
-        
+     void solve(int index)   
 }
 
