@@ -32,6 +32,8 @@ int main(){
 
     solution obj;
 
-    vector<int 
+    vector<int> result = obj.twosum(arr , target);
+
+    for(int result)
 
 }
