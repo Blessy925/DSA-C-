@@ -17,9 +17,17 @@ class solution{
 
                 if(mp.find(needed) != mp.end()){
 
-                    return 
+                    return {mp[needed] , i};
                 }
 
+                mp[nums[i]] = i;
+
             }
+            return{};
         }
+}
+
+int main(){
+
+    vector
 }
