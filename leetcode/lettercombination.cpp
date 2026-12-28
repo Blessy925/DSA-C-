@@ -7,7 +7,10 @@ class solution {
     public:
 
      void solve(int index, string digits, unordered_map<char, string>& mp, string current , vector<string>& result){
-        if
+        if(index == digits.size()){
+            result.push_back(current);
+            
+        }
      }   
 }
 
