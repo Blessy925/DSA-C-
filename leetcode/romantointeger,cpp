@@ -36,5 +36,9 @@ class solution{
 
 int main(){
 
-    string s = "MCM" 
+    string s = "MCMXCIV";
+
+    solution obj;
+
+    
 }
