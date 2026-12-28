@@ -2,3 +2,9 @@
 
 using namespace std;
 
+class solution{
+
+    public:
+      
+       vector<int> twosum(vector<int>)
+}
