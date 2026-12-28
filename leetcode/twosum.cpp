@@ -8,6 +8,13 @@ class solution{
       
        vector<int> twosum(vector<int>& nums , int target){
 
-        unordered_map <int,int> 
+        unordered_map <int,int> mp;
+
+        for(int i =0; i< arr.size() ; i++){
+
+            int needed = target - nums[i];
+
+            if()
+        }
        }
 }
