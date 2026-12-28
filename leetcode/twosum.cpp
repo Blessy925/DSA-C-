@@ -31,5 +31,9 @@ int main(){
 
     vector<int> arr = {1,2,3,3,4,5};
 
-    int target = 
+    int target = 6;
+
+    solution obj;
+
+    cout<< obj.twosum(arr , target);
 }
