@@ -6,6 +6,6 @@ class solution {
 
     public:
 
-     void solve(int index)   
+     void solve(int index, string digits, unordered_map<char, string>)   
 }
 
