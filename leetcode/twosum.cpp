@@ -15,8 +15,12 @@ class solution{
             int needed = target - nums[i];
 
             if(mp.find(needed) != mp.end()){
-                
+
+                return {mp[needed] , i};
             }
+
+            mp[nums[i]] = i;
         }
+        
        }
 }
