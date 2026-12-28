@@ -14,7 +14,9 @@ class solution{
 
             int needed = target - nums[i];
 
-            if()
+            if(mp.find(needed) != mp.end()){
+                
+            }
         }
        }
 }
