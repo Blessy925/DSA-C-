@@ -6,5 +6,8 @@ class solution{
 
     public:
       
-       vector<int> twosum(vector<int>)
+       vector<int> twosum(vector<int>& nums , int target){
+
+        unordered_map <int,int> 
+       }
 }
