@@ -32,9 +32,7 @@ int main() {
 
     vector<int> result = obj.twosum(nums, target);
 
-    for (int index : result) {
-        cout << index << " ";
-    }
+    
 
     return 0;
 }
