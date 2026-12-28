@@ -11,7 +11,11 @@ class solution {
             result.push_back(current);
             return ;
         }
-        string letters = mp[digits]
+        string letters = mp[digits[index]];
+
+        for(int i =0 ; i < letters.size(); i++){
+            
+        }
      }   
 }
 
