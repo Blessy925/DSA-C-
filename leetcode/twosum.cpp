@@ -9,6 +9,6 @@ class solution{
 
         int twosum(vector<int>& nums){
 
-            unordered_map
+            unordered_map<int,int>
         }
 }
