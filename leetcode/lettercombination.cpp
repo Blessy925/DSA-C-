@@ -4,7 +4,7 @@ using namespace std;
 
 class solution{
     public:
-        void solve()
+        void solve(string digits , int index , string current , vector<string)
 }
 
 int main() {
