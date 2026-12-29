@@ -9,8 +9,10 @@ class solution{
         void solve(int digits , string current , vector<string>& ans){
 
             if(index == digits.size()){
-                return push_back()
+                ans.push_back(current);
             }
+
+
 
         }
 
