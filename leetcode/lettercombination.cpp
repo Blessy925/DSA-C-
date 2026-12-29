@@ -33,9 +33,10 @@ class solution{
                     return ans;
                 }
                 else{
-                    solve(digits , "")
+                    solve(digits , "0", "", ans);
                 }
+                return ans;
             }
 
-}
+};
 
