@@ -6,7 +6,9 @@ class solution{
 
     public:
 
-        void solve(int digits , string current , vector<){
+        void solve(int digits , string current , vector<string>& ans){
+
+            if(index == digits.size)
 
         }
 
