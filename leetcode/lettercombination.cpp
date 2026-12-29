@@ -13,7 +13,7 @@ class solution{
 
             string phone[] = {"","","abc","def","ghi","jkl","mno","pqr","stu","vwx","yz"};
 
-            string letters = {phone[]
+            string letters = {phone[digits]
         }
 }
 
