@@ -15,7 +15,7 @@ class solution{
 
             string phone[] = {"","","abc","def","ghi","jkl","mno","pqr","stu","vwx","xyz"};
 
-            string letters = phone[digits[]]
+            string letters = phone[digits[index]]
 
         }
 
