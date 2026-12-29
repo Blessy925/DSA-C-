@@ -5,7 +5,7 @@ using namespace std;
 class solution{
     public :
 
-        void solve()
+        void solve(string digits , int index , )
 }
 
 int main() {
