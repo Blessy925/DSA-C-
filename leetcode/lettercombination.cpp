@@ -6,7 +6,9 @@ class solution{
 
     public:
 
-        void solve()
+        void solve(int digits , int ){
+
+        }
 
         string lettercombinations(string s){
             
