@@ -44,3 +44,20 @@ class solution{
 
 };
 
+int main() {
+
+    Solution obj;
+
+    string digits = "23";
+
+    vector<string> result = obj.letterCombinations(digits);
+
+    cout << "All combinations are:\n";
+
+    for(int i = 0; i < result.size(); i++) {
+        cout << result[i] << " ";
+    }
+
+    return 0;
+}
+
