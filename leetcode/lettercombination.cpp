@@ -10,7 +10,7 @@ class solution{
                 return ;
             }
 
-            string phone[] = 
+            string phone[] = {"","","abc"
         }
 }
 
