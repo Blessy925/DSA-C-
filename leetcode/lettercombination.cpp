@@ -11,7 +11,7 @@ class solution{
                 ans.push_back(current);
             }
 
-            string oh
+            string phone[] = {"","","abc","def",""}
         }
 }
 
