@@ -6,7 +6,7 @@ class solution{
 
     public:
 
-        void solve(int digits , int ){
+        void solve(int digits , string current , vector<){
 
         }
 
