@@ -27,9 +27,14 @@ class solution{
 
             vector<string> lettercombination(string digits){
 
-                vector<string> ans
+                vector<string> ans;
                 
-                if(digits.empty())
+                if(digits.empty()){
+                    return ans;
+                }
+                else{
+                    solve(digits , "")
+                }
             }
 
 }
