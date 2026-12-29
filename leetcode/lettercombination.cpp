@@ -26,8 +26,10 @@ class solution{
             }
 
             vector<string> lettercombination(string digits){
+
+                vector<string> ans
                 
-                if(digits,)
+                if(digits.empty())
             }
 
 }
