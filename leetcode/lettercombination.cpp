@@ -19,7 +19,8 @@ class solution{
 
             for(int i = 0; i < letters.size(); i++){
 
-                current.puch_back()
+                current.push_back(letters[i]);
+
             }
 
         }
