@@ -7,7 +7,9 @@ class solution{
 
         void solve(string digits , int index , string current , vector<string>& ans){
 
-            if(index == )
+            if(index == digits.size()){
+                
+            }
         }
 }
 
