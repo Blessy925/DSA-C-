@@ -13,9 +13,8 @@ class solution{
                 return;
             }
 
-            string phone = {"","","abc","def","ghi","jkl","mno","pqr","stu","vwx","xyz"};
+            string phone[] = {"","","abc","def","ghi","jkl","mno","pqr","stu","vwx","xyz"};
 
-            
 
         }
 
