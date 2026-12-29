@@ -9,22 +9,38 @@ class solution{
 
             if(index == digits.size()){
                 ans.push_back(current);
+                return;
             }
 
-            string phone[] = {"","","abc","def","ghi","jkl","mno","pqr","stu","vwx","yz"};
+            string phone[] = {"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
 
-            string letters = {phone[digits[index]] - '0'};
+            string letters = phone[digits[index] - '0'];
 
             for(int i = 0; i < letters.size();i++){
 
-                current.push_back(letters[i])
+                current.push_back(letters[i]);
+                solve(digits, index + 1 , current ,ans );
+                current.pop_back();
             }
         }
-}
+
+        vector<string> letterCombinations(string digits){
+
+            vector<string> ans;
+
+            if(digits.empty()){
+                return ans;
+            }
+            else{
+                solve(digits , 0 , "",ans);
+            }
+            return ans;
+        }
+};
 
 int main() {
 
-    Solution obj;
+    solution obj;
 
     string digits = "23";
 
