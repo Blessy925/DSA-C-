@@ -35,8 +35,12 @@ class solution{
                 else{
                     solve(digits , "0", "", ans);
                 }
-                return ans;
+               
+        
             }
+             return ans;
+
+        }
 
 };
 
