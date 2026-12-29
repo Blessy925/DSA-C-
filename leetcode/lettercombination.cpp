@@ -13,7 +13,7 @@ class solution{
                 return;
             }
 
-            string phone
+            string phone = {"","","a"}
 
         }
 
