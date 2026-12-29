@@ -10,9 +10,10 @@ class solution{
 
             if(index == digits.size()){
                 ans.push_back(current);
+                return;
             }
 
-
+            string phone
 
         }
 
