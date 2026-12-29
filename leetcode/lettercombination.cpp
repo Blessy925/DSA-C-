@@ -6,7 +6,7 @@ class solution{
     public :
 
         void solve(string digits , int index , string current , vector<string>& ans){
-
+//recursion happening here
             if(index == digits.size()){
                 ans.push_back(current);
                 return;
