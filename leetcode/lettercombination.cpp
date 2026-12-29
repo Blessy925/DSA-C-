@@ -4,7 +4,11 @@ using namespace std;
 
 class solution{
     public:
-        void solve(string digits , int index , string current , vector<string)
+        void solve(string digits , int index , string current , vector<string>& ans){
+            if(index == digits.size()){
+                ans
+            }
+        }
 }
 
 int main() {
