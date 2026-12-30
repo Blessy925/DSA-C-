@@ -28,7 +28,10 @@ class solution{
 
                 vector<string> ans ;
 
-                
+                if(digits.empty()){
+                    return;
+                }
+                else
             }
 
 
