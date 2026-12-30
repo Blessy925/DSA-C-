@@ -5,5 +5,5 @@ using namespace std;
 class solution{
     public:
 
-       void solve(string digits)
+       void solve(string digits , int index , string )
 }
