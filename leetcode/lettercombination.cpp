@@ -40,7 +40,7 @@ class solution{
 };
 int main() {
 
-    Solution obj;
+    solution obj;
 
     string digits = "23";
 
