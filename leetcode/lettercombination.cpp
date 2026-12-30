@@ -31,7 +31,9 @@ class solution{
                 if(digits.empty()){
                     return;
                 }
-                else
+                else{
+                    solve(digits , 0 ,"", )
+                }
             }
 
 
