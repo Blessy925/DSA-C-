@@ -32,10 +32,14 @@ class solution{
                     return;
                 }
                 else{
-                    solve(digits , 0 ,"", )
+                    solve(digits , 0 ,"",ans );
                 }
             }
-
-
+            return ans;
         }
+};
+
+int main(){
+
+    
 }
