@@ -2,4 +2,9 @@
 
 using namespace std;
 
-class solution
+class solution{
+
+    public:
+
+        void solve (string)
+}
