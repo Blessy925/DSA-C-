@@ -15,8 +15,11 @@ class solution{
                 ans.push_back(current);
             }
 
-            string letters 
+            string letters = phone[digits[index]]; 
 
-            for(int i = 0; i < l)
+            for(int i = 0; i < letters.size(); i++){
+
+                current
+            }
         }
 }
