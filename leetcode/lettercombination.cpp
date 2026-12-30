@@ -13,7 +13,10 @@ class solution{
 
         for(int i = 0; i<letters.size(); i++){
             current.push_back(letters[i]);
-            solve(digits , index + 1 , current , ans)
+            solve(digits , index + 1 , current , ans);
+            current.pop_back();
         }
        }
+
+       vector<string>
 }
