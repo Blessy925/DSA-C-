@@ -18,5 +18,7 @@ class solution{
         }
        }
 
-       vector<string>
+       vector<string> lettercombination(string digit){
+        
+       }
 }
