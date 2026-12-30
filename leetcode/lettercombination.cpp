@@ -25,6 +25,8 @@ class solution{
                 current.pop_back();
             }
 
-            vector<string> 
+            vector<string> lettercombinations(string digits){
+                
+            }
         }
 }
