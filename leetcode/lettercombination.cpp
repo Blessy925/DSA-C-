@@ -18,6 +18,6 @@ class solution{
 
             string letters = phone[digits[index - '0']];
 
-            
+            for(int i = 0 ; i < )
         }
 }
