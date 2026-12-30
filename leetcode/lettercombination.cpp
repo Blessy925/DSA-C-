@@ -38,8 +38,17 @@ class solution{
             return ans;
         }
 };
+int main() {
 
-int main(){
+    Solution obj;
 
-    
+    string digits = "23";
+
+    vector<string> ans = obj.lettercombination(digits);
+
+    for(int i = 0; i < ans.size(); i++) {
+        cout << ans[i] << " ";
+    }
+
+    return 0;
 }
