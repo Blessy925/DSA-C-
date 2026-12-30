@@ -15,6 +15,8 @@ class solution{
                 ans.push_back(current);
             }
 
-            
+            string
+
+            for(int i = 0; i < l)
         }
 }
