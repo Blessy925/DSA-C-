@@ -27,11 +27,13 @@ class solution{
 
             vector<string> lettercombinations(string digits){
 
+                vector
+
                 if(digits.empty()){
                     return ans;
                 }
 
-                solve
+                solve(digits , 0 ,"", ans )
             }
         }
 }
