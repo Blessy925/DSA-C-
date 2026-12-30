@@ -15,7 +15,7 @@ class solution{
                 ans.push_back(current);
             }
 
-            string
+            string letters 
 
             for(int i = 0; i < l)
         }
