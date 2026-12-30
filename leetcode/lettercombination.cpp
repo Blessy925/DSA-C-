@@ -26,7 +26,12 @@ class solution{
             }
 
             vector<string> lettercombinations(string digits){
-                
+
+                if(digits.empty()){
+                    return ans;
+                }
+
+                solve
             }
         }
 }
