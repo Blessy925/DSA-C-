@@ -27,7 +27,7 @@ class solution{
 
             vector<string> lettercombinations(string digits){
 
-                vector
+                vector<string> ans = "";
 
                 if(digits.empty()){
                     return ans;
@@ -35,5 +35,6 @@ class solution{
 
                 solve(digits , 0 ,"", ans )
             }
+            return ans;
         }
-}
+};
