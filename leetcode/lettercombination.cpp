@@ -24,7 +24,10 @@ class solution{
                 current.pop_back();
             }
 
-            vector<string> lettercombination()
+            vector<string> lettercombination(string digits){
+
+                vector<string> ans = 
+            }
 
 
         }
