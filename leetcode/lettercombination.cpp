@@ -4,7 +4,9 @@ using namespace std;
 
 class solution{
 
-    
+    public:
+
+        
 }
 
 
