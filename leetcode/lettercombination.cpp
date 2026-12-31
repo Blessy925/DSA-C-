@@ -33,9 +33,11 @@ class solution{
                 return ans;
             }
             else{
-                solev
+                solve(digits , 0 ,"",ans);
             }
+            return ans;
         }
+
 };
 
 int main(){
