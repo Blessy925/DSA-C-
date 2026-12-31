@@ -17,7 +17,11 @@ class solution{
 
             string letters = phone[digits[index]];
 
-            for(int i = 0 ; i < )
+            for(int i = 0 ; i < letters.size();i++){
+
+                current.push_back(letters[i]);
+                solve
+            }
         }
 };
 
