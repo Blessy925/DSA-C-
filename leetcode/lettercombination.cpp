@@ -6,7 +6,10 @@ class solution{
 
     public:
 
-        void solve(string digits , int index , )
+        void solve(string digits , int index , string current , vector<string>& ans){
+
+            un
+        }
 };
 
 int main(){
