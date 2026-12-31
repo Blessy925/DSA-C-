@@ -44,13 +44,7 @@ int main(){
 
     string digit = "23";
 
-    solution obj;
-
-    vector<string> result = obj.lettercombination(digit);
-
-    for(auto x : result){
-        cout<< x <<" ";
-    }
+    vector
 }
 
 
