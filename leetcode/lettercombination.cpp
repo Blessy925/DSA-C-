@@ -6,7 +6,7 @@ class solution{
 
     public:
 
-        
+        void solve(string digits , int index , string )
 }
 
 
