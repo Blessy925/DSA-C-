@@ -17,7 +17,7 @@ class solution{
                 return;
             }
 
-            string letters = 
+            string letters = phone
 
         }
 }
