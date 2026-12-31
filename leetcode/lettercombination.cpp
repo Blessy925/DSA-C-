@@ -44,7 +44,9 @@ int main(){
 
     string digit = "23";
 
-    vector
+    solution obj;
+
+    vector<string> result = obj.
 }
 
 
