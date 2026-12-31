@@ -31,7 +31,7 @@ class solution{
 
             vector<string> ans;
 
-            if(ans.empty()){
+            if(digits.empty()){
                 return ans;
             }
             else{
