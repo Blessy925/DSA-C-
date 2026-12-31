@@ -49,7 +49,9 @@ int main(){
 
     vector<string> result = obj.lettercombination(digit);
 
-    for(auto x : )
+    for(auto x : result){
+        cout<< x <<" ";
+    }
 }
 
 
