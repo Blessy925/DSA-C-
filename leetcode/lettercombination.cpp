@@ -47,7 +47,9 @@ int main(){
 
     solution obj;
 
-    vector<string> result
+    vector<string> result = obj.lettercombination(digit);
+
+    for(auto x : )
 }
 
 
