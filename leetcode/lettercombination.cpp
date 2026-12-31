@@ -43,7 +43,11 @@ class solution{
 
 int main(){
 
-    string 
+    string digit = "23";
+
+    solution obj;
+
+    
 }
 
 
