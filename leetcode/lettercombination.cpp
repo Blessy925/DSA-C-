@@ -17,7 +17,10 @@ class solution{
 
             string letters = phone[digits[index]];
 
-            for(int i = 0; i< letter.size(); i++)
+            for(int i = 0; i< letter.size(); i++){
+                current.push_back(letters[i]);
+                solve(digits , index + 1, current , nas)
+            }
         }
 
         vector<string> lettercombination(string digits){
