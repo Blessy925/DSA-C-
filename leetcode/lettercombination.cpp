@@ -8,7 +8,7 @@ class solution{
 
         void solve(string digits , int index , string current , vector<string>& ans){
 
-            unordered_map<char, string> phone ={{'2',"abc"},{'3',"def"}.{''}}
+            unordered_map<char, string> phone ={{'2',"abc"},{'3',"def"},{'3',"ghi"},{}}
 
             if(index == digits.size()){
                 ans.push_back(current);
