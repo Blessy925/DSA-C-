@@ -25,10 +25,8 @@ class solution{
                 solve(digits , index +1 , current , ans);
                 current.pop_back();
             }
-
-            
-
         }
+        
 }
 
 
