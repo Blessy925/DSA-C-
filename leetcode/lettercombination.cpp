@@ -35,8 +35,9 @@ class solution{
                 return;
             }
             else{
-                
+                solve(digits , 0 , "", ans);
             }
+            return ans;
         }
 }
 
