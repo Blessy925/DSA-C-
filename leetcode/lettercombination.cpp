@@ -19,22 +19,12 @@ class solution{
 
             for(int i = 0; i< letter.size(); i++){
                 current.push_back(letters[i]);
-                solve(digits , index + 1, current , nas)
+                solve(digits , index + 1, current , ans);
+                current.pop_back();
             }
         }
 
-        vector<string> lettercombination(string digits){
-
-            vector<string> ans;
-
-            if(digits.empty()){
-                return ans;
-            }
-            else{
-                solve(digits , 0 ,"",ans);
-            }
-            return ans;
-        }
+        
 
 };
 
