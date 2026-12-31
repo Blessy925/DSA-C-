@@ -10,8 +10,10 @@ class solution{
 
             if(index == digits.size()){
 
-                ans
+                ans.push_back(current);
+                return;
             }
+            
         }
 }
 
