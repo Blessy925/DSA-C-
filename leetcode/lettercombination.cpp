@@ -32,7 +32,7 @@ class solution{
             vector<string> ans;
 
             if(ans.empty()){
-                return;
+                return ans;
             }
             else{
                 solve(digits , 0 , "", ans);
