@@ -15,7 +15,9 @@ class solution{
                 return;
             }
 
-            string letters = phone[]
+            string letters = phone[digits[index]];
+
+            for(int i = 0; i< letter.size(); i++)
         }
 
         vector<string> lettercombination(string digits){
