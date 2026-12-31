@@ -15,7 +15,9 @@ class solution{
                 return;
             }
 
-            for()
+            string letters = phone[digits[index]];
+
+            for(int i = 0 ; i < )
         }
 };
 
