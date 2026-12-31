@@ -46,7 +46,12 @@ int main(){
 
     solution obj;
 
-    vector<string> result = obj.
+    vector<string> result = obj.lettercombination(digit);
+
+    for(auto x : result){
+        cout<< x <<" ";
+    }
+    return 0;
 }
 
 
