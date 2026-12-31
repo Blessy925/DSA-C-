@@ -17,7 +17,7 @@ class solution{
                 return;
             }
 
-            string letters = phone
+            string letters = phone[digits[index]];
 
         }
 }
