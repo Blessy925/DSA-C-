@@ -19,6 +19,8 @@ class solution{
 
             string letters = phone[digits[index]];
 
+            for(int)
+
         }
 }
 
